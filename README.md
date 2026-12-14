@@ -1,3 +1,5 @@
+**Please note this project was orginally completed as part of DSAN6000 at Georgetown University with group members. The repo has been copied to my personal GitHub for viewing purposes.**
+
 # DSAN 6000 Project
 
 ## Overview
