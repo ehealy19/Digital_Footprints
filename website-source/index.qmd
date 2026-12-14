@@ -1,0 +1,197 @@
+---
+title: ""
+subtitle: "DSAN 6000 Big Data Analytics - Fall 2025"
+format:
+  html:
+    include-after-body:
+      text: |
+        <script>
+        document.addEventListener('DOMContentLoaded', function() {
+          const title = "Digital Footprints: What Subreddits Reveal about City-Level Diversity";
+          const titleEl = document.getElementById('typewriter-title');
+          const cursorEl = document.getElementById('cursor');
+          const tocEl = document.querySelector('#quarto-margin-sidebar') || document.querySelector('.sidebar') || document.getElementById('TOC');
+          const sections = document.querySelectorAll('section');
+
+          // Check if this is a page reload (refresh)
+          const navEntries = performance.getEntriesByType('navigation');
+          const isReload = navEntries.length > 0 && navEntries[0].type === 'reload';
+
+          // Check if we've already visited home in this session
+          const hasVisitedHome = sessionStorage.getItem('homeVisited') === 'true';
+
+          // Play animation on: first visit OR page refresh
+          const shouldPlayAnimation = !hasVisitedHome || isReload;
+
+          // Mark that we've visited home
+          sessionStorage.setItem('homeVisited', 'true');
+
+          if (shouldPlayAnimation) {
+            // Hide content sections and TOC initially
+            sections.forEach(function(section) {
+              section.style.opacity = '0';
+            });
+            if (tocEl) tocEl.style.opacity = '0';
+
+            let i = 0;
+            function typeWriter() {
+              if (i < title.length) {
+                titleEl.innerHTML += title.charAt(i);
+                i++;
+                setTimeout(typeWriter, 75);
+              } else {
+                setTimeout(function() {
+                  cursorEl.style.display = 'none';
+                  // Reveal content sections and TOC
+                  sections.forEach(function(section) {
+                    section.style.transition = 'opacity 0.8s ease';
+                    section.style.opacity = '1';
+                  });
+                  if (tocEl) {
+                    tocEl.style.transition = 'opacity 0.8s ease';
+                    tocEl.style.opacity = '1';
+                  }
+                }, 1000);
+              }
+            }
+            setTimeout(typeWriter, 300);
+          } else {
+            // Skip animation - show everything immediately
+            titleEl.innerHTML = title;
+            cursorEl.style.display = 'none';
+          }
+        });
+        </script>
+---
+
+<h1 style="min-height: 1.5em;"><span id="typewriter-title"></span><span id="cursor">|</span></h1>
+
+::: {.city-colors-bar}
+:::
+
+## Team Members
+
+- Marie Vaughan
+- Samyu Vakkalanka
+- Satomi Ito
+- Lizzie Healy
+
+## Project Overview
+
+**High-Level Problem Statement:**
+
+How do urban communities across America express their local identity, engage with content, and communicate on social media? By analyzing city-focused subreddits, we uncover the digital footprints that reveal city-level diversity in language, sentiment, and community engagement.
+
+### Dataset
+
+- **Source:** Reddit Comments and Submissions
+- **Time Period:** June 2023 - July 2024
+- **Subreddits:**
+   - Houston:
+      - r/houston | r/HoustonSocials | r/HoustonFood | r/HoustonPlatonicR4R | r/HoustonClassifieds |r/rockets | r/HoustonEvents | r/Texans | r/Houstonphotography | r/houstoncirclejerk | r/HoustonHistory | r/AskHouston | r/HoustonBeer | r/houstonjobs | r/HoustonGardening | r/HoustonGuns | r/houstongeeks | r/HoustonOutlaws | r/PokemonGoHouston | r/HoustonF1
+   - New York City:
+      - r/nyc | r/asknyc | r/NYKnicks | r/NYYankees | r/NYGiants | r/newyorkcity | r/FoodNYC | r/NYStateOfMind | r/nyjets | r/nycrail | r/NewYorkMets | r/nycHistory | r/newyork | r/nyu | r/circlejerknyc | r/NewYorkIslanders | r/columbia | r/mets | r/RunNYC | r/MicromobilityNYC
+   - Philadelphia:
+      - r/philly | r/philadelphia |r/philadelphiaforall | r/PhillyPA | r/PhillyPics | r/Phillylist | r/philadelphiajobs | r/phillymeetsup | r/SouthPhiladelphia | r/phillycirclejerk | r/PhiladelphiaHistory | r/AskPhilly | r/Phillies | r/philadelphiamusic | r/PhillyStreetArt | r/PhiladelphiaFlyers | r/philadelphiaeagles | r/PhiladelphiaEats | r/PhillyUnion | r/phillyrunning | r/Flyers | r/Phillyriders | r/Phillywiki2x
+   - Los Angeles:
+      - r/AskLosAngeles | r/LosAngeles | r/lakers | r/Dogers | r/LAClippers | r/LosAngelesRams | r/losangeleskings | r/LAFC | r/LAGalaxy | r/LAlist | r/socialhiking | r/angelsbaseball | r/UCLA | r/USC | r/FoodLosAngeles | r/LosAngelesRealEstate | r/LARentals | r/MovingToLosAngeles | r/LosAngelesSocialClub | r/CarIndependentLA
+   - Chicago:
+      - r/chicago | r/CHICubs | r/chicagobulls | r/hawks | r/chicagofood | r/whitesox | r/ChicagoSuburbs | r/chicagobeer | r/chicagotrees | r/chicagofire | r/AskChicago | r/chicagomusicscene | r/chicagojobs | r/chicagohousing | r/ChicagoConcerts | r/ChicagoList | r/chicagoapartments | r/ChicagoFishing | r/CarFreeChicago | r/WindyCity
+
+- **Scale:** 14.9M
+- **Size:** 7.63 GB
+
+### Business Questions
+
+We address 10 business questions spanning three analytical approaches:
+
+**Exploratory Data Analysis (EDA):**
+
+1. How popular is a particular subreddit in terms of unique users?
+2. What time of day do people post the most?
+3. Which kind of posts get the most engagement?
+
+**Natural Language Processing (NLP):**
+
+4. What is the overall sentiment of each city's subreddit? How does this change based on NBA team performance?
+5. Which city uses the most vulgar language?
+6. Which words indicate the distinct dialect for each city?
+7. What are the most talked about topics in each city?
+
+**Machine Learning (ML):**
+
+8. Can we predict post score (upvotes - downvotes) based on content keywords and city characteristics?
+9. Can we create an average posting for each city using a character-based LSTM?
+10. Can we predict which food-related posts will receive high engagement based on cuisine type, city, and content features?
+
+See [BUSINESS_QUESTIONS.md](https://github.com/gu-dsan6000/fall-2025-project-team08/blob/main/BUSINESS_QUESTIONS.md) for detailed technical approaches.
+
+## Methodology
+
+### Data Processing Infrastructure
+
+- **Platform:** Apache Spark cluster on AWS EC2
+- **Processing:** Distributed computing with PySpark
+- **Storage:** Amazon S3 for data lake architecture
+- **Scale:** Processing hundreds of millions of rows
+
+### Analysis Pipeline
+
+1. **Data Acquisition & Filtering** (Milestone 0)
+   - Copy full Reddit dataset from source bucket
+   - Filter to subreddits of interest
+   - Generate dataset statistics
+
+2. **Exploratory Data Analysis** (Milestone 1) → [EDA Page](eda.qmd)
+   - Statistical analysis
+   - Temporal patterns
+   - Community comparisons
+
+3. **Natural Language Processing** (Milestone 2) → [NLP Page](nlp.qmd)
+   - Sentiment analysis
+   - Topic modeling
+   - Text mining
+
+4. **Machine Learning** (Milestone 3) → [ML Page](ml.qmd)
+   - Feature engineering
+   - Model training and evaluation
+   - Prediction and classification
+
+5. **Final Analysis** (Milestone 4) → [Conclusion](conclusion.qmd)
+   - Synthesis of findings
+   - Business recommendations
+
+## Key Findings Preview
+
+### Major Insights
+
+1. People post most during the daytime and enjoy talking about sports.
+2. Vulgarity is common, sentiments differ, and common words are often region related.
+3. Political discourse depends on national narratives, and ML can learn and re-create city-specific language.
+
+### Business Impact
+
+Our work allows us to recommend exactly how to optimize post engagement, based on the folowing elements:
+
+1. When to post (during the day) and what to post about (sports and transportation)
+2. The language, sentiment, and vulgarity to use in each city specific subreddit
+3. Specific locational references to make to seem like a local 
+4. The option to generate an appropriate city-specific post template with machine learning
+
+## Navigation
+
+Use the navigation bar above to explore:
+
+- **[EDA](eda.qmd)**: Exploratory data analysis with statistical insights and temporal patterns
+- **[NLP](nlp.qmd)**: Natural language processing analysis including sentiment and topics
+- **[ML](ml.qmd)**: Machine learning models and predictions
+- **[Conclusion](conclusion.qmd)**: Summary of findings and recommendations
+
+## Repository
+
+- **GitHub:** [https://github.com/gu-dsan6000/fall-2025-project-team08](https://github.com/gu-dsan6000/fall-2025-project-team08)
+- **Documentation:** All code, data outputs, and analysis documentation available in repository
+
+::: {.city-colors-bar}
+:::
+

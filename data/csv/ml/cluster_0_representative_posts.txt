@@ -1,0 +1,32 @@
+CLUSTER 0 - REPRESENTATIVE AND OUTLIER POSTS
+================================================================================
+
+🎯 MOST REPRESENTATIVE (CENTER) POST:
+ID: l7wbpjk
+City: new york
+Position: PC1=-2.7, PC2=0.2
+Distance from center: 0.0
+Sentiment: 0.026
+
+TEXT:
+--------------------------------------------------------------------------------
+Disagree with everything you said except New Yorkers shooting themselves in the foot by only voting Democrat, which is exactly right. It breeds the kind of corruption you see in NYC and Albany. We need viable alternatives outside the party.
+--------------------------------------------------------------------------------
+
+
+⚠️  OUTLIER POST:
+ID: l5tyf67
+City: new york
+Position: PC1=-0.7, PC2=4.1
+Distance from center: 4.4
+Sentiment: 0.000
+
+TEXT:
+--------------------------------------------------------------------------------
+[https://s.abcnews.com/images/Politics/bronx-trump-crowd\_1716512703715\_hpEmbed\_3x2\_992.jpg](https://s.abcnews.com/images/Politics/bronx-trump-crowd_1716512703715_hpEmbed_3x2_992.jpg)
+
+[https://i.dailymail.co.uk/1s/2024/05/23/22/85271313-13448735-image-a-20\_1716499715630.jpg](https://i.dailymail.co.uk/1s/2024/05/23/22/85271313-13448735-image-a-20_1716499715630.jpg)
+
+How come Trump crowds in Bronx seem 100x more diverse than anything the Dems can muster up?
+--------------------------------------------------------------------------------
+

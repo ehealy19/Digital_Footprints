@@ -1,0 +1,36 @@
+CLUSTER 5 - REPRESENTATIVE AND OUTLIER POSTS
+================================================================================
+
+🎯 MOST REPRESENTATIVE (CENTER) POST:
+ID: l9ut881
+City: philly
+Position: PC1=-2.6, PC2=-0.0
+Distance from center: 0.0
+Sentiment: 0.096
+
+TEXT:
+--------------------------------------------------------------------------------
+Are you serious? Youre saying that people don’t feel safe around Trump supporters? Thats so weak, give me a break.. I have been to protests and rallies on both sides and I can tell you with confidence that you are not in any more danger being around Trump folk vs being around Biden folk.
+--------------------------------------------------------------------------------
+
+
+⚠️  OUTLIER POST:
+ID: kyjfiyj
+City: chicago
+Position: PC1=0.4, PC2=3.3
+Distance from center: 4.5
+Sentiment: -0.780
+
+TEXT:
+--------------------------------------------------------------------------------
+Yea whatever loser democrat you are truly ignorant and entitled little 💩 KAREN...
+
+RACISM IS DEAD unless you are talking about your beloved mumble mouth biden or BLACK SUPREMACY!  
+
+Racism started with your party and is still your party you want the proof HERE 
+
+[https://www.facebook.com/607626319739286/videos/1374459582751941](https://www.facebook.com/607626319739286/videos/1374459582751941)
+
+[https://www.history.com/topics/19th-century/ku-klux-klan](https://www.history.com/topics/19th-century/ku-klux-klan)  <-- democrats
+--------------------------------------------------------------------------------
+

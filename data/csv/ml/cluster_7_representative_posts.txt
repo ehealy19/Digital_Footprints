@@ -1,0 +1,42 @@
+CLUSTER 7 - REPRESENTATIVE AND OUTLIER POSTS
+================================================================================
+
+🎯 MOST REPRESENTATIVE (CENTER) POST:
+ID: k01wbld
+City: chicago
+Position: PC1=1.5, PC2=-0.2
+Distance from center: 0.0
+Sentiment: -0.318
+
+TEXT:
+--------------------------------------------------------------------------------
+I have multiple floors and only have one wall in one room that touches with a neighbors space everything else is an outside wall so lives similar to a sfh, imho.
+
+And sure it’s cool and edgy to say fuck HOa’s but how else are you supposed to pay for building maintenance, repairs and operating costs that multiple people share.  If you don’t have HOA’s collecting dues and paying bills and scheduling maintenance, most buildings would be uninhabitable  after 20-30 years.  There has to be a system and HOA is it. It’s also a democratically elected position so if people have problems with their HOA they could always vote them out, or volunteer and run it themselves.  People just don’t understand what it takes to maintain a multi million dollar property.
+--------------------------------------------------------------------------------
+
+
+⚠️  OUTLIER POST:
+ID: lclebsv
+City: los angeles
+Position: PC1=4.1, PC2=7.1
+Distance from center: 7.8
+Sentiment: 0.000
+
+TEXT:
+--------------------------------------------------------------------------------
+LAIST Guide to Voter Guides  
+[https://laist.com/news/politics/2024-election-california-primary-los-angeles-laist-guide-to-la-voting-guides](https://laist.com/news/politics/2024-election-california-primary-los-angeles-laist-guide-to-la-voting-guides)
+
+[https://laist.com/news/politics/voter-game-plan](https://laist.com/news/politics/voter-game-plan)
+
+[https://progressivevotersguide.com/california](https://progressivevotersguide.com/california)
+
+[https://calmatters.org/california-voter-guide-2024/](https://calmatters.org/california-voter-guide-2024/)
+
+[https://voterguide.sos.ca.gov/](https://voterguide.sos.ca.gov/)
+
+  
+[https://bluevoterguide.org/](https://bluevoterguide.org/)
+--------------------------------------------------------------------------------
+

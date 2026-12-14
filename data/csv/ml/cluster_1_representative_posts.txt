@@ -1,0 +1,643 @@
+CLUSTER 1 - REPRESENTATIVE AND OUTLIER POSTS
+================================================================================
+
+🎯 MOST REPRESENTATIVE (CENTER) POST:
+ID: kdnjfow
+City: los angeles
+Position: PC1=91.5, PC2=6.3
+Distance from center: 1.9
+Sentiment: 0.505
+
+TEXT:
+--------------------------------------------------------------------------------
+>[Now do California](https://www.reddit.com/r/JoeRogan/comments/m1dt10/city_of_austin_will_defy_texas_governor_and_keep/gqf10ib/?context=3)
+
+"Pro-life"
+
+>If data disinfects, here’s a bucket of bleach:
+
+>**Texans are 17% more likely to be m\*rdered than Californians.**
+
+>**Texans are also 34% more likely to be r\*ped and 25% more likely to k\*ll themselves than Californians.** https://www.cdc.gov/nchs/pressroom/sosmap/suicide-mortality/suicide.htm
+
+>Fort Worth, Texas, has the same population as San Francisco and has **1.5x as many murders. Again, a Republican mayor and Republican governor.** [Nobody ever writes about those places!](https://twitter.com/bubbaprog/status/1527487403061026818)
+
+>San Francisco has the same population as Jacksonville, Florida. **Jacksonville, with a Republican mayor and a Republican governor, has had more than three times as many murders this year as San Francisco**
+
+>**Californians on average live two years, four months and 24 days longer than Texans.** https://www.mercurynews.com/2020/08/04/liberal-policies-like-californias-keep-blue-state-residents-living-longer-study-finds/
+
+>Compared with families in California, **those in Texas earn 13% less and pay 3.8 percentage points more in taxes.** (Texas makes up for no wealth income tax with higher taxes and fees on the poor and more than double property tax for the middle class)
+
+|Income Bracket|Texas Tax Rate|California Tax Rate|
+|:-|:-|:-|
+|0-20%|**13%**|10.5%|
+|20-40%|**10.9%**|9.4%|
+|40-60%|**9.7%**|8.3%|
+|60-80%|8.6% |9.0% |
+|80-95%|7.4%|9.4%|
+|95-99%|5.4%|9.9%|
+|99-100%|3.1%|12.4%|
+
+Sources: https://itep.org/whopays/
+
+>Sadly, the uncritical aping of this erroneous economic narrative reflects not only reporters’ gullibility but also their utility for conservative ideologues and corporate lobbyists, who score political points and regulatory concessions by spreading a spurious story line about California’s decline.
+
+>Don’t expect facts to change this. Reporters need a plot twist, and conservatives need California to lose.
+
+https://www.sacbee.com/opinion/op-ed/article258940938.html https://www.reddit.com/r/bayarea/comments/u55v9w/critics_predicted_california_would_lose_silicon/i500g4h/
+
+>#Liberal policies, like California’s, keep blue-state residents living longer
+
+>**U.S. should follow California’s lead to improve its health outcomes, researchers say**
+
+>It generated headlines in 2015 when the average life expectancy in the U.S. began to fall after decades of meager or no growth.
+
+>But it didn’t have to be that way, a team of researchers suggests in a new, peer-reviewed study Tuesday. And, in fact, **states like California, which have implemented a broad slate of liberal policies, have kept pace with their Western European counterparts.**
+
+>**Simply shifting from the most conservative labor laws to the most liberal ones, Montez said, would by itself increase the life expectancy in a state by a whole year.**
+
+>If every state implemented the most liberal policies in all 16 areas, researchers said, **the average American woman would live 2.8 years longer, while the average American man would add 2.1 years to his life.**
+
+>**Whereas, if every state were to move to the most conservative end of the spectrum, it would decrease Americans’ average life expectancies by two years. On the country’s current policy trajectory, researchers estimate the U.S. will add about 0.4 years to its average life expectancy.**
+
+>**Meanwhile, the life expectancy in states like California and Hawaii, which has the highest in the nation at 81.6 years, is on par with countries described by researchers as “world leaders:” Canada, Iceland and Sweden.**
+
+>The study, co-authored by researchers at six North American universities, found that **if all 50 states had all followed the lead of California** and other liberal-leaning states on policies ranging from labor, immigration and civil rights to tobacco, gun control and the environment, it could have added between **two and three years to the average American life expectancy.**
+
+>“We can take away from the study that **state policies and state politics have damaged U.S. life expectancy since the ’80s,”** said Jennifer Karas Montez, a Syracuse University sociologist and the study’s lead author. **“Some policies are going in a direction that extend life expectancy. Some are going in a direction that shorten it. But on the whole, that the net result is that it’s damaging U.S. life expectancy.”**
+
+>Montez and her team saw the alarming numbers in 2015 and wanted to understand the root cause. What they found dated back to **the 1980s, when state policies began to splinter down partisan lines.** They examined 135 different policies, spanning over a dozen different fields, enacted by states between 1970 and 2014, and assigned states “liberalism” scores from zero — the most conservative — to one, the most liberal. When they compared it against state mortality data from the same timespan, the correlation was undeniable.
+
+>“When we’re looking for explanations, we need to be looking back historically, to see what are the roots of these troubles that have just been percolating now for 40 years,” Montez said.
+
+>**From 1970 to 2014, California transformed into the most liberal state in the country** by the 135 policy markers studied by the researchers. It’s followed closely by Connecticut, which moved the furthest leftward from where it was 50 years ago, and a cluster of other states in the northeastern U.S., then Oregon and Washington.
+
+>Liberal policies on the environment (emissions standards, limits on greenhouse gases, solar tax credit, endangered species laws), labor (high minimum wage, paid leave, no “right to work”), access to health care (expansion of Medicaid under the Affordable Care Act, legal abortion), tobacco (indoor smoking bans, cigarette taxes), gun control (assault weapons ban, background check and registration requirements) and civil rights (ratification of the Equal Rights Amendment, equal pay laws, bans on discrimination and the death penalty) all resulted in better health outcomes, according to the study. For example, researchers found positive correlation between California’s car emission standards and its high minimum wage, to name a couple, with its longer lifespan, which at an average of 81.3 years, is among the highest in the country.
+
+>In the same time, Oklahoma moved furthest to the right, but Mississippi, Georgia, South Carolina and a host of other southern states still ranked as more conservative, according to the researchers.
+
+>West Virginia ranked last in 2017, with an average life expectancy of about 74.6 years, which would put it 93rd in the world, right between Lithuania and Mauritius, and behind Honduras, Morocco, Tunisia and Vietnam. Mississippi, Oklahoma and South Carolina rank only slightly better.
+
+>It’s those states that moved in a conservative direction, researchers concluded, that held back the overall life expectancy in the U.S.
+
+https://www.mercurynews.com/2020/08/04/liberal-policies-like-californias-keep-blue-state-residents-living-longer-study-finds/
+
+#Texas has highest maternal mortality rate in developed world
+
+>As the Republican-led state legislature has slashed funding to reproductive healthcare clinics, the maternal mortality rate doubled over just a two-year period
+
+https://www.theguardian.com/us-news/2016/aug/20/texas-maternal-mortality-rate-health-clinics-funding
+
+>Mothers who live in areas with heavy oil and gas developments have between a 40 percent and 70 percent greater chance of giving birth to babies with congenital heart defects
+
+https://www.upi.com/Health_News/2019/07/18/Study-links-congenital-heart-disease-to-oil-gas-development/2461563465617/
+
+>#Meanwhile, life-saving practices that have become widely accepted in other affluent countries — and in a few states, notably California — have yet to take hold in many American hospitals.
+
+>As the maternal death rate has mounted around the U.S., a small cadre of reformers has mobilized.
+
+>Some of the **earliest and most important work has come in California**
+
+>Hospitals that adopted the toolkit saw a **21 percent decrease in near deaths** from maternal bleeding in the first year.
+
+>By 2013, according to Main, maternal deaths in California fell to around 7 per 100,000 births, similar to the numbers in Canada, France and the Netherlands — **a dramatic counter to the trends in other parts of the U.S.**
+
+>California Maternal Quality Care Collaborative is informed by a professor of obstetrics and gynecology at Stanford and the University of California-San Francisco, who for many years ran the ob/gyn department at a San Francisco hospital.
+
+>Launched a decade ago, CMQCC aims to reduce not only mortality, but also life-threatening complications and racial disparities in obstetric care
+
+>It began by analyzing maternal deaths in the state over several years; in almost every case, it discovered, there was "at least some chance to alter the outcome."
+
+http://www.npr.org/2017/05/12/527806002/focus-on-infants-during-childbirth-leaves-u-s-moms-in-danger
+
+>#Want to live longer, even if you're poor? Then move to a big city in California.
+
+>A low-income **resident of San Francisco lives so much longer** that it's equivalent to San Francisco curing cancer. All these statistics come from a massive new project on life expectancy and inequality that was just [published in the Journal of the American Medical Association](http://www.vox.com/2016/4/13/11420230/life-expectancy-income).
+
+>California, for instance, has been a national leader on smoking bans. Harvard's David Cutler, a co-author on the study "It's some combination of formal public policies and the effect that comes when you're around fewer people who have behaviors... high numbers of immigrants help explain the beneficial effects of immigrant-heavy areas with high levels of social support.
+--------------------------------------------------------------------------------
+
+
+⚠️  OUTLIER POST:
+ID: 17fgk32
+City: new york
+Position: PC1=140.0, PC2=123.0
+Distance from center: 126.6
+Sentiment: 0.924
+
+TEXT:
+--------------------------------------------------------------------------------
+**Monday**
+
+LiPS Lecture Series: Daniel O'Brien  
+1:15-2:30pm  
+Avery 600 Ware Lounge  
+Crudité from Westside Market  
+[RSVP here](https://streaklinks.com/Bs7FDaK7e7kKuPs9owL6KYcn/https%3A%2F%2Fwww.arch.columbia.edu%2Fevents%2F3155-daniel-o-brien?email=ac4203%40columbia.edu)  
+
+
+&#x200B;
+
+  
+CJEB Lunchtime Seminar - Masahiko Uotani ⌧✓  
+1-2pm  
+Geffen 1  
+Unspecified lunch  
+[RSVP here](https://streaklinks.com/Bs7FDaO19f-b0xQmlQ4Q8qt6/https%3A%2F%2Fevents.columbia.edu%2Fcal%2Fevent%2FeventView.do%3Fb%3Dde%26calPath%3D%252Fpublic%252Fcals%252FMainCal%26guid%3DCAL-00bbdb7c-8a1c4f77-018a-1deb5b8e-000028efevents%40columbia.edu%26recurrenceId%3D?email=ac4203%40columbia.edu)  
+
+
+&#x200B;
+
+  
+N.T. Wang Distinguished Lecture 2023 Reception  
+6-7pm  
+Low 1  
+Reception food
+
+&#x200B;
+
+&#x200B;
+
+**Tuesday**
+
+Munch & Chat w/ CSSI Staff  
+3-4pm  
+Watson 8  
+Unspecified snacks  
+[RSVP here](https://streaklinks.com/Bs7FDaSt7a5MdMlEUwYpf4R5/https%3A%2F%2Fevents.columbia.edu%2Fgo%2FCSSIMC2?email=ac4203%40columbia.edu)  
+
+
+&#x200B;
+
+  
+CCE Fashion & Lifestyle Industry Showcase ⤫  
+5-7pm  
+Uris 107  
+Light refreshments  
+[RSVP here](https://streaklinks.com/Bs7FDaSOTp0p8--T2gZ79Qnf/https%3A%2F%2Fwww.college.columbia.edu%2Fevents%2Fevent%2Fcce-fashion-lifestyle-industry-showcase?email=ac4203%40columbia.edu)  
+
+
+&#x200B;
+
+  
+Columbia University Democrats vs. Republicans Debate 2023  
+8-9pm  
+Havemeyer 309  
+Unspecified food
+
+&#x200B;
+
+&#x200B;
+
+**Wednesday**
+
+Nothing
+
+&#x200B;
+
+&#x200B;
+
+**Thursday**
+
+Columbia Climate School Open House ✓  
+8:30am-12:45pm  
+Faculty House 1  
+Refreshments likely  
+[RSVP here](https://streaklinks.com/Bs7FDaSZmScvvjNq-wPkRqtA/https%3A%2F%2Fapply.climate.columbia.edu%2Fportal%2Fevents%3Fid%3Db4547772-77ac-49e9-b203-3300a4c87707?email=ac4203%40columbia.edu)  
+
+
+&#x200B;
+
+  
+HRI Promise of Climate Transition Litigation Lecture ✓  
+12:10-1:10pm  
+Greene 107  
+Light lunch  
+[RSVP here](https://events.columbia.edu/go/ISHRclimatelitigation)  
+
+
+&#x200B;
+
+  
+
+
+Assault on History & Public Education Event ✓  
+5-6:30pm  
+Buell 1  
+Reception foods  
+RSVP to [history@columbia.edu](mailto:history@columbia.edu)   
+
+
+&#x200B;
+
+  
+CUBPS x CWBS Bank of America Diversity Showcase  
+6-7:30pm  
+Lerner B60  
+Reception foods  
+
+
+&#x200B;
+
+  
+Columbia Queer Alliance Weekly Dinner  
+6:30-8pm  
+Schapiro 106 Donaldson Lounge  
+Unspecified dinner  
+
+
+&#x200B;
+
+  
+Charles Drew Premedical Society Panel 2023  
+7:30-8:30pm  
+Lerner 1 Arledge Cinema  
+Light refreshments  
+
+
+&#x200B;
+
+  
+Yuriy Tarnawsky Honorific Symposium  
+Oct 27 8-9pm  
+Casa Italiana 1  
+Reception foods  
+[RSVP here](https://streaklinks.com/Bs7FDaaq6sN0hcSvPAj1JP0z/https%3A%2F%2Fevents.columbia.edu%2Fcal%2Fevent%2FeventView.do%3Fb%3Dde%26calPath%3D%252Fpublic%252Fcals%252FMainCal%26guid%3DCAL-00bbdb7c-8a405c80-018a-4210b6e8-00002e54events%40columbia.edu%26recurrenceId%3D?email=ac4203%40columbia.edu)
+
+&#x200B;
+
+&#x200B;
+
+**Friday**
+
+Liberal & Progressive Jews Shabbat Dinner
+
+8-10pm
+
+Kraft 4C
+
+Kosher dinner
+
+[RSVP here](https://columbiabarnardhillel.org/event/liberal-and-progressive-jews-shabbat-dinner/)
+
+&#x200B;
+
+&#x200B;
+
+Kraft Rosh Hashanah Dinner  
+8:30-9:30pm  
+Kraft LL1 Rennert  
+Kosher dinner  
+[RSVP here](https://columbiabarnardhillel.org/event/kraft-shabbat-dinner-106/)  
+
+
+&#x200B;
+
+&#x200B;
+
+**Saturday**
+
+Black Residential Spooky Open House
+
+1-3pm
+
+538 West 114th Street
+
+Candy
+
+&#x200B;
+
+&#x200B;
+
+**Sunday**
+
+Nada
+
+&#x200B;
+
+&#x200B;
+
+\* Special event  
+° Held off of Columbia campuses  
+✣ Held on CUIMC campus  
+⌧ Held on Manhattanville campus  
+¤ Graduate student event  
+✓Open to the public  
+† Open to alumni  
+⤫ Open to undergraduates only  
+
+
+&#x200B;
+
+  
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_  
+*Looking ahead*  
+
+
+&#x200B;
+
+  
+Roundtable & Lunch with Neil R. Brown  
+Oct 30 12-1pm  
+CSSW 1  
+Unspecified lunch  
+[RSVP here](https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb7c-8b1380fe-018b-15cd5544-0000598devents@columbia.edu&recurrenceId=)  
+
+
+&#x200B;
+
+  
+Religious Diversity Workshop: Intro to Faith at Columbia  
+Oct 30 1-2:30pm  
+Earl 1 Schiff Room  
+Unspecified lunch  
+[RSVP here](https://events.columbia.edu/go/religiousdiversity)  
+
+
+&#x200B;
+
+  
+Afternoon of Science Series - Department of Physiology  
+Oct 30 4:30-5:30pm  
+SON 7  
+Reception foods  
+[RSVP here](https://events.columbia.edu/go/Physiology)  
+
+
+&#x200B;
+
+  
+Lindenauer Distinguished Speaker Series - Aravamuthan ✣✓  
+Oct 30 5-6pm  
+CUIMC Faculty Club 4  
+Reception foods  
+[RSVP here](https://streaklinks.com/Bs7FDaeg4MvXjJIzjAF9Wc0v/https%3A%2F%2Fevents.columbia.edu%2Fgo%2Flindenauer2023?email=ac4203%40columbia.edu)  
+
+
+&#x200B;
+
+  
+Eric R. Kandel Lecture 2023 - Edward Boyden ✓  
+Oct 30 5-7:30pm  
+Forum 1  
+Reception foods  
+[RSVP here](https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-8b040943-018b-06fd6423-00005ad8events@columbia.edu&recurrenceId=)  
+AEI@CU How to be Conservative on Wall Street Panel  
+Oct 30 7:14-8:15pm  
+Location TBA  
+Refreshments likely  
+[RSVP here](https://airtable.com/appWCNKSh8s7nD7uP/shrCHKL3nw0mGmLa9)  
+
+
+&#x200B;
+
+  
+LiPS Lecture Series: Jenna Davis  
+Oct 31 1:15-2:30pm  
+Avery 600 Ware Lounge  
+Crudité from Westside Market  
+[RSVP here](https://streaklinks.com/Bs7FDaaHh_IH9nLNEwTdvxGv/https%3A%2F%2Fwww.arch.columbia.edu%2Fevents%2F3156-jenna-davis?email=ac4203%40columbia.edu)  
+
+
+&#x200B;
+
+  
+Department of Psychology Colloquium: Bottini/Paulesu  
+Nov 1 4-5:30pm  
+Schermerhorn 3  
+Reception foods  
+[RSVP here](https://streaklinks.com/Bs7FDaeaWmXVHsN5nARfaIP6/https%3A%2F%2Fpsychology.columbia.edu%2Fevents%2Fcolloquium-gabriella-bottini-eraldo-paulesu?email=ac4203%40columbia.edu)  
+
+
+&#x200B;
+
+  
+CCE Undergraduate Media Industry Showcase ⤫  
+Nov 1 5-7pm  
+Uris 107  
+Light refreshments  
+[RSVP here](https://streaklinks.com/Bs7FDaicnPGQynvIWgSbL-p5/https%3A%2F%2Fevents.columbia.edu%2Fcal%2Fevent%2FeventView.do%3Fb%3Dde%26calPath%3D%252Fpublic%252Fcals%252FMainCal%26guid%3DCAL-00bbdb7c-8a172970-018a-19938c77-000043c7events%40columbia.edu%26recurrenceId%3D?email=ac4203%40columbia.edu)  
+
+
+&#x200B;
+
+  
+Disability Services' Try it Out Thursdays: Focusing Strategies  
+Nov. 2 2-3pm  
+Faculty House 1  
+Light refreshments  
+RSVP to [mkm2176@columbia.edu](mailto:mkm2176@columbia.edu)  
+
+
+&#x200B;
+
+  
+Columbia Community Hour - November  
+Nov 2 5-7pm  
+Faculty House 1  
+Popcorn  
+[RSVP here](https://streaklinks.com/Bs7FDaeXV6iviqcwswgxvQKl/https%3A%2F%2Ffacultyhouse.columbia.edu%2Fcontent%2Fcommunity-hour?email=ac4203%40columbia.edu)  
+
+
+&#x200B;
+
+  
+Roundtable & Lunch with László Varró  
+Nov 8 1-2pm  
+CSSW 1  
+Unspecified lunch  
+[RSVP here](https://events.columbia.edu/cal/event/eventView.do?b=de&calPath=%2Fpublic%2Fcals%2FMainCal&guid=CAL-00bbdb71-8b37886c-018b-38ac41c4-00001abbevents@columbia.edu&recurrenceId=)  
+
+
+&#x200B;
+
+  
+GSAPP Lecture with Jeanne Gang\*  
+Nov 8 6:30-7:30pm  
+Avery LL1 Wood Auditorium  
+Refreshments likely  
+[RSVP here](https://streaklinks.com/Bs7FDaefn5kdB_QLCA1AFW6g/https%3A%2F%2Fwww.arch.columbia.edu%2Fevents%2F3106-jeanne-gang?email=ac4203%40columbia.edu)  
+
+
+&#x200B;
+
+  
+Matthew Bogdanos: Repatriating Stolen Cultural Artifacts Lecture  
+12-1pm  
+Greene 104  
+Unspecified lunch  
+[RSVP here](https://events.columbia.edu/go/bogdanos)  
+
+
+&#x200B;
+
+  
+Teaching with AI: Notes from the Frontline Event  
+Nov 9 12:10-1:25pm  
+Butler 212  
+Light lunch  
+[RSVP here](https://streaklinks.com/Bs7FDai6uj0EDdwzvgFT3GZT/https%3A%2F%2Fevents.columbia.edu%2Fcal%2Fevent%2FeventView.do%3Fb%3Dde%26calPath%3D%252Fpublic%252Fcals%252FMainCal%26guid%3DCAL-00bbdb70-89f31342-0189-f5737083-000044a8events%40columbia.edu%26recurrenceId%3D?email=ac4203%40columbia.edu)  
+
+
+&#x200B;
+
+  
+Disability Services' Try it Out Thursdays: Synthesis Notes  
+Nov. 9 2-3pm  
+Faculty House 1  
+Light refreshments  
+RSVP to [mkm2176@columbia.edu](mailto:mkm2176@columbia.edu)  
+
+
+&#x200B;
+
+  
+Artist Talk with Vesna Pavlović ✓  
+Nov 9 6-8pm  
+IAB 12  
+Reception foods  
+[RSVP here](https://streaklinks.com/Bs7FDai9PTArhrAkSgdiGSeM/https%3A%2F%2Fevents.columbia.edu%2Fcal%2Fevent%2FeventView.do%3Fb%3Dde%26calPath%3D%252Fpublic%252Fcals%252FMainCal%26guid%3DCAL-00bbdb71-8a172512-018a-1837b7b6-00001a6eevents%40columbia.edu%26recurrenceId%3D?email=ac4203%40columbia.edu)  
+
+
+&#x200B;
+
+  
+LiPS Lecture Series: Sai Balakrishnan  
+Nov 14 1:15-2:30pm  
+Avery 600 Ware Lounge  
+Crudité from Westside Market  
+[RSVP here](https://streaklinks.com/Bs7FDaiYGGnusweuSwg2Qodq/https%3A%2F%2Fwww.arch.columbia.edu%2Fevents%2F3157-sai-balakrishnan?email=ac4203%40columbia.edu)  
+
+
+&#x200B;
+
+  
+Process of Obtaining a Mortgage Event ¤  
+Nov 14 12-1pm  
+Butler 203  
+Unspecified refreshments  
+[RSVP here](https://streaklinks.com/Bs7FDai8fGLJ-33ouAi4lIMO/https%3A%2F%2Fevents.columbia.edu%2Fcal%2Fevent%2FeventView.do%3Fb%3Dde%26calPath%3D%252Fpublic%252Fcals%252FMainCal%26guid%3DCAL-00bbdb7c-8a269c23-018a-29117fa9-000043b7events%40columbia.edu%26recurrenceId%3D?email=ac4203%40columbia.edu)  
+
+
+&#x200B;
+
+  
+MSUP Faculty Meeting  
+Nov 15 1:15-2:45pm  
+Avery 600 Ware Lounge  
+Catered lunch  
+
+
+&#x200B;
+
+  
+Department of Psychology Colloquium: Ghetti  
+Nov 15 4-5:30pm  
+Schermerhorn 3  
+Reception foods  
+[RSVP here](https://streaklinks.com/Bs7FDaiHR8QqjcCMdwJWuHXs/https%3A%2F%2Fpsychology.columbia.edu%2Fevents%2Fcolloquium-simona-ghetti?email=ac4203%40columbia.edu)  
+
+
+&#x200B;
+
+  
+Disability Services' Try it Out Thursdays: Test Anxiety  
+Nov. 16 2-3pm  
+Faculty House 1  
+Light refreshments  
+RSVP to [mkm2176@columbia.edu](mailto:mkm2176@columbia.edu)  
+
+
+&#x200B;
+
+  
+CEJB Lecture on Japan's Unlost Decades ⌧✓  
+Nov 28 12:45-1:15pm  
+Geffen 490  
+Unspecified lunch  
+[RSVP here](https://streaklinks.com/Bs7FDamXlxmz6j3C7gaddESa/https%3A%2F%2Fbusiness.columbia.edu%2Fcjeb%2Fevents%2Fupcoming-events?email=ac4203%40columbia.edu)
+
+&#x200B;
+
+  
+MSUP Faculty Meeting  
+Nov 29 1:15-2:45pm  
+Avery 600 Ware Lounge  
+Catered lunch
+
+&#x200B;
+
+  
+Department of Psychology Colloquium: Buffalo  
+Nov 29 4-5:30pm  
+Schermerhorn 3  
+Reception foods  
+[RSVP here](https://streaklinks.com/Bs7FDaeo6DgvM-ku3gB2pUwD/https%3A%2F%2Fpsychology.columbia.edu%2Fevents%2Fcolloquium-elizabeth-buffalo?email=ac4203%40columbia.edu)  
+
+
+&#x200B;
+
+  
+Preservation Lecture Series: Françoise Bollack  
+Nov 30 12-1pm  
+Fayerweather 209  
+Light refreshments  
+[RSVP here](https://streaklinks.com/Bs7FDaicHP0yso5N2wjaQn4R/https%3A%2F%2Fwww.arch.columbia.edu%2Fevents%2F3112-lucia-allais?email=ac4203%40columbia.edu)  
+
+
+&#x200B;
+
+  
+Columbia Community Hour - December  
+Dec 7 5-7pm  
+Faculty House 1  
+Popcorn  
+[RSVP here](https://streaklinks.com/Bs7FDamLC5pYK2_7ew1jf3X1/https%3A%2F%2Ffacultyhouse.columbia.edu%2Fcontent%2Fcommunity-hour?email=ac4203%40columbia.edu)  
+
+
+&#x200B;
+
+  
+Columbia Community Hour - February  
+Feb 1 5-7pm  
+Faculty House 1  
+Popcorn  
+[RSVP here](https://streaklinks.com/Bs7FDaqQEAFb6sZ_xwCXc0pF/https%3A%2F%2Ffacultyhouse.columbia.edu%2Fcontent%2Fcommunity-hour?email=ac4203%40columbia.edu)  
+
+
+&#x200B;
+
+  
+Columbia Community Hour - March  
+Mar 7 5-7pm  
+Faculty House 1  
+Popcorn  
+[RSVP here](https://streaklinks.com/Bs7FDai6-smuMl_9cQu6FJXN/https%3A%2F%2Ffacultyhouse.columbia.edu%2Fcontent%2Fcommunity-hour?email=ac4203%40columbia.edu)  
+
+
+&#x200B;
+
+  
+Columbia Community Hour - April  
+Apr 4 5-7pm  
+Popcorn  
+Light refreshments  
+[RSVP here](https://streaklinks.com/Bs7FDamSEsJKdJSg6gNxKnUZ/https%3A%2F%2Ffacultyhouse.columbia.edu%2Fcontent%2Fcommunity-hour?email=ac4203%40columbia.edu)  
+
+
+&#x200B;
+
+  
+Columbia Community Hour - May  
+May 2 5-7pm  
+Popcorn  
+Light refreshments  
+[RSVP here](https://streaklinks.com/Bs7FDamwcIXAD1xzmwklCCBn/https%3A%2F%2Ffacultyhouse.columbia.edu%2Fcontent%2Fcommunity-hour?email=ac4203%40columbia.edu)  
+
+
+&#x200B;
+
+  
+*Please note that this newsletter is provided for informational purposes. Attendees are strongly encouraged to RSVP and arrive on time to ensure proper access; entry is at the discretion of each host. The inclusion or emittance of events on this email list should not be construed as an intentional endorsement or opposition of any group, individual, or viewpoint. Should you have any questions or wish to be removed, please email* [*a.cronson@columbia.edu*](mailto:a.cronson@columbia.edu)*.*
+--------------------------------------------------------------------------------
+

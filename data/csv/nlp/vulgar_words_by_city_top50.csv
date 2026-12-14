@@ -1,0 +1,251 @@
+city,vulgar_word,count,rank
+chicago,shit,47368,1
+chicago,fuck,34676,2
+chicago,fucking,31655,3
+chicago,hell,21691,4
+chicago,damn,17745,5
+chicago,ass,15053,6
+chicago,sucks,13666,7
+chicago,stupid,10387,8
+chicago,dumb,8056,9
+chicago,suck,7590,10
+chicago,shitty,6818,11
+chicago,bullshit,5982,12
+chicago,wtf,5645,13
+chicago,fucked,5014,14
+chicago,blow,4806,15
+chicago,hole,4489,16
+chicago,harder,3969,17
+chicago,balls,3680,18
+chicago,asshole,3547,19
+chicago,crap,3336,20
+chicago,lsd,3255,21
+chicago,fuckin,3169,22
+chicago,idiot,3129,23
+chicago,pissed,3017,24
+chicago,dick,2826,25
+chicago,bitch,2583,26
+chicago,dirty,2312,27
+chicago,piss,2275,28
+chicago,nasty,1829,29
+chicago,queer,1803,30
+chicago,sex,1717,31
+chicago,crack,1688,32
+chicago,shota,1545,33
+chicago,laid,1536,34
+chicago,goddamn,1525,35
+chicago,god damn,1516,36
+chicago,fucks,1403,37
+chicago,screw,1317,38
+chicago,dope,1278,39
+chicago,dumbass,1271,40
+chicago,moron,1210,41
+chicago,poop,1208,42
+chicago,sexual,1135,43
+chicago,crappy,1080,44
+chicago,shitting,1042,45
+chicago,piece of shit,1026,46
+chicago,toilet,1019,47
+chicago,butt,956,48
+chicago,shits,890,49
+chicago,bitching,875,50
+houston,shit,869,1
+houston,fuck,597,2
+houston,fucking,528,3
+houston,hole,516,4
+houston,ass,475,5
+houston,damn,404,6
+houston,hell,366,7
+houston,sucks,223,8
+houston,stupid,210,9
+houston,dick,207,10
+houston,sex,183,11
+houston,suck,173,12
+houston,bitch,168,13
+houston,wtf,151,14
+houston,pussy,130,15
+houston,dirty,126,16
+houston,fucked,110,17
+houston,dumb,108,18
+houston,circlejerk,100,19
+houston,shitty,95,20
+houston,balls,91,21
+houston,cum,90,22
+houston,bullshit,90,23
+houston,asshole,81,24
+houston,idiot,77,25
+houston,horny,76,26
+houston,butt,75,27
+houston,crap,71,28
+houston,cock,71,29
+houston,meth,67,30
+houston,blow,66,31
+houston,crack,63,32
+houston,toilet,62,33
+houston,penis,61,34
+houston,harder,61,35
+houston,sexual,57,36
+houston,nasty,50,37
+houston,fuckin,49,38
+houston,naked,49,39
+houston,laid,49,40
+houston,piss,44,41
+houston,screw,41,42
+houston,dope,40,43
+houston,porn,35,44
+houston,boobs,35,45
+houston,nsfw,34,46
+houston,bitches,34,47
+houston,tits,34,48
+houston,fucker,33,49
+houston,dumbass,32,50
+los angeles,shit,106074,1
+los angeles,fuck,84614,2
+los angeles,fucking,77674,3
+los angeles,hell,44129,4
+los angeles,damn,42123,5
+los angeles,ass,42060,6
+los angeles,sucks,22942,7
+los angeles,stupid,21605,8
+los angeles,wtf,21021,9
+los angeles,dumb,17553,10
+los angeles,suck,12040,11
+los angeles,fucked,11092,12
+los angeles,shitty,10873,13
+los angeles,bullshit,10695,14
+los angeles,blow,8370,15
+los angeles,bitch,8271,16
+los angeles,balls,7529,17
+los angeles,fuckin,7401,18
+los angeles,harder,7353,19
+los angeles,idiot,6575,20
+los angeles,dirty,6388,21
+los angeles,dick,5721,22
+los angeles,pissed,5583,23
+los angeles,hole,5413,24
+los angeles,crap,5264,25
+los angeles,asshole,5003,26
+los angeles,dumbass,4215,27
+los angeles,nasty,3818,28
+los angeles,piss,3543,29
+los angeles,crack,3289,30
+los angeles,god damn,3275,31
+los angeles,goddamn,3245,32
+los angeles,kike,3215,33
+los angeles,sex,2856,34
+los angeles,shitting,2785,35
+los angeles,dope,2776,36
+los angeles,sm,2772,37
+los angeles,meth,2771,38
+los angeles,fucks,2641,39
+los angeles,laid,2457,40
+los angeles,moron,2381,41
+los angeles,shits,2168,42
+los angeles,screw,2027,43
+los angeles,poop,1863,44
+los angeles,toilet,1806,45
+los angeles,piece of shit,1790,46
+los angeles,bitching,1753,47
+los angeles,pros,1674,48
+los angeles,butt,1632,49
+los angeles,crappy,1569,50
+new york,shit,202094,1
+new york,fuck,124092,2
+new york,fucking,123076,3
+new york,ass,64475,4
+new york,hell,58385,5
+new york,damn,48807,6
+new york,nigga,47509,7
+new york,stupid,32848,8
+new york,sucks,32721,9
+new york,dumb,28220,10
+new york,yankee,25398,11
+new york,wtf,23490,12
+new york,suck,21290,13
+new york,bullshit,18095,14
+new york,bitch,18024,15
+new york,fucked,17669,16
+new york,balls,14174,17
+new york,shitty,13659,18
+new york,fuckin,13090,19
+new york,dick,12981,20
+new york,blow,10200,21
+new york,idiot,9222,22
+new york,harder,8988,23
+new york,dirty,8438,24
+new york,hole,8299,25
+new york,pissed,7526,26
+new york,pussy,6546,27
+new york,asshole,6406,28
+new york,crap,6334,29
+new york,bitches,6121,30
+new york,nasty,5659,31
+new york,sex,5646,32
+new york,crack,5431,33
+new york,dumbass,5343,34
+new york,shits,4983,35
+new york,piss,4800,36
+new york,moron,4578,37
+new york,god damn,4446,38
+new york,fucks,4444,39
+new york,goddamn,3986,40
+new york,shitting,3403,41
+new york,sexual,3182,42
+new york,dope,3106,43
+new york,rape,3049,44
+new york,piece of shit,2893,45
+new york,butt,2823,46
+new york,screw,2725,47
+new york,sexy,2560,48
+new york,hoes,2422,49
+new york,bitching,2319,50
+philly,shit,20025,1
+philly,fuck,15890,2
+philly,fucking,13624,3
+philly,hell,7102,4
+philly,damn,5771,5
+philly,ass,4845,6
+philly,sucks,4229,7
+philly,stupid,4001,8
+philly,dumb,3045,9
+philly,bullshit,2804,10
+philly,shitty,2749,11
+philly,fucked,2323,12
+philly,suck,2313,13
+philly,wtf,1853,14
+philly,asshole,1641,15
+philly,fuckin,1528,16
+philly,harder,1376,17
+philly,hole,1308,18
+philly,dirty,1222,19
+philly,crap,1163,20
+philly,idiot,1162,21
+philly,bitch,1140,22
+philly,pissed,1108,23
+philly,piss,1086,24
+philly,dick,1046,25
+philly,blow,998,26
+philly,crack,943,27
+philly,balls,848,28
+philly,sob,761,29
+philly,sex,740,30
+philly,poop,712,31
+philly,goddamn,680,32
+philly,fucks,614,33
+philly,sexual,605,34
+philly,nasty,553,35
+philly,laid,507,36
+philly,piece of shit,496,37
+philly,dope,496,38
+philly,god damn,463,39
+philly,dickhead,442,40
+philly,dumbass,439,41
+philly,toilet,433,42
+philly,queer,423,43
+philly,shits,418,44
+philly,screw,411,45
+philly,moron,396,46
+philly,heroin,389,47
+philly,rape,369,48
+philly,crappy,369,49
+philly,shitting,354,50

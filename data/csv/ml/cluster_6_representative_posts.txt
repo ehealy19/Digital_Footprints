@@ -1,0 +1,118 @@
+CLUSTER 6 - REPRESENTATIVE AND OUTLIER POSTS
+================================================================================
+
+🎯 MOST REPRESENTATIVE (CENTER) POST:
+ID: ktapw4b
+City: new york
+Position: PC1=45.5, PC2=-1.0
+Distance from center: 0.4
+Sentiment: 0.997
+
+TEXT:
+--------------------------------------------------------------------------------
+In a later earnings call with investors, Premier Chief Administrative Officer Craig McKasson explained that, with minor exceptions, the two companies “actually shared fees on all of their contracts,” so “there was aligned incentives.”  
+  
+**By 2014, Greater New York owned about 12 percent of Premier, making it the company’s largest owner. Over seven years, Greater New York had the option to sell off a seventh of its stock in Premier annually, and it began to do so — earning a combined $105 million in sales in 2014 and 2015.**  
+  
+The association’s path to $1 billion culminated with the sale of four for-profit arms. Premier bought two purchasing organizations from Greater New York for $325 million in 2016, then another purchasing organization and a consulting firm for $291.5 million in 2020. The deal got Greater New York out of the group purchasing business while expanding Premier’s massive portfolio.  
+  
+**While purchasing organizations were originally intended to send savings back into hospitals, a chunk of the $1 billion made from the Premier transactions has gone into Greater New York itself, its efforts to gain more taxpayer funding, and its executives.**  
+  
+Raske’s and Perlman’s compensations started to soar in 2013, thanks to equity payments that coincided with Premier’s public offering. Between 2013 and 2022, the equity payments, combined with salaries and bonuses, brought Raske a total of at least $60 million and Perlman at least $54 million, according to tax filings.  
+  
+According to a 2019 state financial disclosure form, that year Perlman owned two homes, one apartment, and one condo worth a total of between $12 million and $13 million, in addition to an investment portfolio worth a minimum of $16.9 million. (He has since reported no longer owning the two homes.) Raske is a longtime resident of Westchester County, but in 2020, his wife purchased an additional $1.8 million home in Montauk, according to property records.  
+  
+In response to detailed questions about Greater New York’s business history, hospital association spokesperson Brian Conway offered a brief statement to New York Focus.  
+  
+“Serving our members has always been gnyha’s ultimate mission,” Conway said. “The time was right to further secure gnyha’s long-term financial stability by monetizing valuable assets. Most important, the transaction greatly strengthened our core mission — member advocacy — for years to come.”  
+  
+Conway did not answer questions about how much of Greater New York’s excess revenue had gone to directly defraying hospital costs, nor whether hospitals had saved money by having Greater New York as their group purchasing agent.  
+  
+Since taking over Greater New York’s regional group purchasing empire, Premier has disclosed that it holds an ownership interest in six vendors that seek to offer products through the middleman. Records show that as of January, five of them did have Premier contracts, ranging from a pharmaceutical company to a manufacturer of personal protective equipment. Those companies for the most part are required to bid competitively, the disclosure states.  
+  
+AS THE SALES deepened its coffers, Greater New York significantly increased its campaign donations through its for-profit arms. While federal and state laws restrict corporate donations to candidates’ campaigns, the association has found other ways to influence elections.  
+  
+**Between 1995 and 2015, the group donated $669,000 to all efforts related to federal elections. Since 2016, it has donated $31.8 million, according to records maintained by the Federal Election Commission.**  
+  
+Since New York Senator Chuck Schumer became the us Senate Democratic leader in 2016, Greater New York has donated more than $23 million to the Senate Majority pac, which is the main supplier of outside funding for Democrats in Senate races — and, as a super pac, can take unlimited sums from corporations.  
+  
+A longtime ally of Greater New York, Schumer called the criticism of group purchasing organizations “ridiculous” in a 2006 antitrust hearing. In 2009, Perlman collected and bundled $131,700 for Schumer’s campaign fund, according to Newsday. When GPOs came under scrutiny again in 2011 — this time for their potential role in creating shortages of life-saving prescription drugs — Premier released a study concluding that “gray market” resellers were to blame. Two months later, Schumer called for a Federal Trade Commission investigation, citing the Premier report.  
+  
+Schumer, now the Senate majority leader, did not respond to a request for comment.  
+  
+Greater New York spent $2.53 million on federal lobbying in 2019, according to OpenSecrets, placing it fifth in the country among all hospital lobbying spenders, and first among local organizations.  
+  
+In 2020, when then-President Donald Trump tweeted that he favored price transparency language in a Covid-19 economic stimulus bill, the association strongly opposed those efforts. In an email to members after the language was carved out, Greater New York reportedly stated that it was “pleased that extraneous measures supported by the Trump Administration, such as surprise billing and price transparency provisions, were not included in the final legislation.”  
+  
+Instead, most of the publicly available information about group purchasing organizations depends on what they choose to self-report.
+--------------------------------------------------------------------------------
+
+
+⚠️  OUTLIER POST:
+ID: k7okm1a
+City: los angeles
+Position: PC1=62.2, PC2=22.7
+Distance from center: 29.0
+Sentiment: -0.997
+
+TEXT:
+--------------------------------------------------------------------------------
+It's even worst than that
+
+"Law enforcement" across the country behind fentanyl:
+
+>A Riverside County Sheriff’s Deputy was found with 104 pounds of fentanyl in his vehicle. Interestingly, he did not have any symptoms from this exposure to so much fentanyl, which he is charged with transporting and selling.
+
+https://www.desertsun.com/story/news/crime_courts/2023/09/25/charges-filed-in-fentanyl-case-against-riverside-county-sheriffs-deputy/70964542007/ https://twitter.com/RyanMarino/status/1706642670808969250
+
+More local police "distributing drugs":
+
+https://www.nytimes.com/2023/08/17/us/police-officers-fbi-raid-antioch-california.html
+
+Fox News uses a ["serial killer"](https://www.reddit.com/r/ChicoCA/comments/nc0waa/things_that_make_you_go_huh_chico_spends_487_of/i7oqenf/) LAPD officer with [actual Nazi social media](https://twitter.com/jerryiannelli/status/1469404374342373377) to argue for increasing police funding and that LA is bad (and he's paid by LA taxpayers while bragging he doesn't live in LA and hates it) even though LA is [one of the safest cities in America](https://www.reddit.com/r/LosAngeles/comments/uqg80k/not_bad_los_angeles/) (despite [Fox News election season "crime" coverage](https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/YLF2SCMQRZBJBHWJT4LZ7DXFSM.png))
+
+**67 full-time police employees just to push negative talking points about a city *they don't even live in* but claim to "protect and serve"**
+
+>The LAPD and LA Sheriff together have 67 full-time employees working on PR and propaganda. People don't realize that they spend a lot of money and time to plant these stories:
+
+https://www.latimes.com/california/story/2020-08-30/police-public-relations https://twitter.com/equalityAlec/status/1470790952558243848 https://twitter.com/equalityAlec/status/1484966547244433416
+
+Just the single local police department of SFPD has a team of full-time employees who work on "counterinsurgency communications" to push bad San Francisco talking points, while the other SFPD full-time employees **watch crime and laugh while doing nothing** https://www.reddit.com/r/sanfrancisco/comments/r16sn1/san_francisco_police_just_watch_as_burglary/
+
+SFPD text messages where they brag about not living in the cities they "serve":
+
+>SFPD police officers exchanged racist, sexist and homophobic text messages — calling African Americans “monkeys” and encouraging the killing of “half-breeds,” among other slurs
+
+https://www.sfchronicle.com/bayarea/article/SFPD-s-texting-scandal-Court-rules-officers-12955853.php
+
+Multiple videos of SFPD laughing and watching while letting criminals get away so they can blame the DA:
+
+>Cops practically invented quiet quitting
+
+https://www.reddit.com/r/sanfrancisco/comments/x0gdrb/sfpd_blatantly_stopped_caring_and_theyre_not_even/ https://www.reddit.com/r/sanfrancisco/comments/i21t8z/sfpd_when_you_ask_them_to_do_literally_anything/ https://www.reddit.com/r/sanfrancisco/comments/jcqn3v/surreal_experience_with_sf_police/ https://www.reddit.com/r/sanfrancisco/comments/m9sbdr/i_just_watched_sfpd_let_a_dui_driver_off_i_am/
+
+>Experts baffled by video showing San Francisco police apparently watching as burglary unfolds
+
+https://www.sfchronicle.com/bayarea/article/Video-showing-SFPD-apparently-watching-as-16650311.php https://www.reddit.com/r/sanfrancisco/comments/1052fbh/sfpd_is_a_joke/ https://www.reddit.com/r/bayarea/comments/r2cujj/experts_baffled_by_video_showing_san_francisco/
+
+>San Francisco police just watch as burglary appears to unfold, suspects drive away, surveillance video shows
+
+https://www.sfchronicle.com/bayarea/article/San-Francisco-police-only-watch-as-burglary-16647876.php
+
+>Thieves still break into car in front of police cruiser with lights on at Alamo Square
+
+https://www.reddit.com/r/sanfrancisco/comments/160at91/thieves_still_break_into_car_in_front_of_police/
+
+Long history of these videos:
+
+>Police Dept. video scandal quietly slipping into Phase B
+
+https://www.sfgate.com/bayarea/matier-ross/article/Police-Dept-video-scandal-quietly-slipping-into-2557003.php
+
+>This is a much bigger problem in America than we realize because Republicans use **conservative culture wars** ["guns and gays"](https://www.reddit.com/r/ToiletPaperUSA/comments/ln1sif/turning_point_usa_and_young_americas_foundation/gy9utts/) politics and ["control the narrative" tactics](https://www.reddit.com/r/ToiletPaperUSA/comments/ln1sif/turning_point_usa_and_young_americas_foundation/h21ph7s/), the police department control of local news dependent for access, the camera footage evidence ([getting caught deleting camera footage again](https://www.kxan.com/news/local/williamson-county/wilco-commissioners-call-for-sheriff-chodys-resignation-say-they-have-no-confidence/) or releasing after 3 *years* or released immediately if it helps police), the "law and order" politicians, the arrests (["black and white Americans use cannabis at similar levels" but black Americans are 800% more likely to get punished for it](https://www.vox.com/identities/2018/5/14/17353040/racial-disparity-marijuana-arrests-new-york-city-nypd) and [*even after legalization*](https://www.vox.com/policy-and-politics/2018/1/29/16936908/marijuana-legalization-racial-disparities-arrests)), the statistics themselves (how the police stop better crime statistics ["FBI may shut down police use-of-force database due to lack of police participation](https://www.washingtonpost.com/crime-law/2021/12/09/fbi-police-shooting-data/) or [how they block their own domestic violence research showing "400% higher in the law-enforcement community"](https://www.reddit.com/r/ChicoCA/comments/nc0waa/things_that_make_you_go_huh_chico_spends_487_of/gy9715n/))
+
+More data on this:
+
+https://www.reddit.com/r/ChicoCA/comments/nc0waa/things_that_make_you_go_huh_chico_spends_487_of/gy6my83/
+--------------------------------------------------------------------------------
+

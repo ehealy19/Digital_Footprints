@@ -1,0 +1,76 @@
+city,dominant_topic,count
+chicago,11,26126
+chicago,0,14868
+chicago,1,9516
+chicago,8,7765
+chicago,7,7022
+chicago,13,5981
+chicago,10,5015
+chicago,3,4808
+chicago,9,4633
+chicago,2,4458
+chicago,4,3747
+chicago,6,2879
+chicago,12,2176
+chicago,5,1445
+chicago,14,1418
+houston,11,8459
+houston,1,7243
+houston,2,6553
+houston,0,5598
+houston,9,5558
+houston,7,5453
+houston,4,4885
+houston,10,4672
+houston,13,4463
+houston,8,4075
+houston,3,2995
+houston,6,2031
+houston,14,1296
+houston,5,432
+houston,12,293
+los angeles,11,27472
+los angeles,9,17026
+los angeles,0,16863
+los angeles,7,15193
+los angeles,1,13973
+los angeles,4,13798
+los angeles,8,12417
+los angeles,6,12330
+los angeles,13,11495
+los angeles,2,9845
+los angeles,10,7438
+los angeles,3,6108
+los angeles,12,2802
+los angeles,14,1655
+los angeles,5,1620
+new york,9,23583
+new york,1,22746
+new york,13,22254
+new york,0,17761
+new york,2,17645
+new york,7,15889
+new york,4,12226
+new york,10,12192
+new york,11,11814
+new york,8,10752
+new york,3,9461
+new york,6,8238
+new york,5,5859
+new york,12,3583
+new york,14,3552
+philly,1,11561
+philly,0,6114
+philly,11,5732
+philly,8,4038
+philly,13,3029
+philly,7,2915
+philly,9,2365
+philly,3,2165
+philly,10,2040
+philly,2,1978
+philly,4,1905
+philly,6,1403
+philly,5,1120
+philly,14,451
+philly,12,165

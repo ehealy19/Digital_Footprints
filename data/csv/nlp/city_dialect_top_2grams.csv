@@ -1,0 +1,151 @@
+city,ngram,count,rank,ngram_size
+chicago,r chicago,47092,1,2
+chicago,please contact,25639,2,2
+chicago,questions concerns,25506,3,2
+chicago,message compose,25492,4,2
+chicago,compose r,25492,5,2
+chicago,contact moderators,25487,6,2
+chicago,moderators subreddit,25486,7,2
+chicago,action performed,25486,8,2
+chicago,performed automatically,25485,9,2
+chicago,bot action,25485,10,2
+chicago,subreddit message,25482,11,2
+chicago,automatically please,25482,12,2
+chicago,chicago questions,20653,13,2
+chicago,years ago,19010,14,2
+chicago,get around,18146,15,2
+chicago,last year,17970,16,2
+chicago,chicago related,17528,17,2
+chicago,m sure,17514,18,2
+chicago,related subreddits,17414,19,2
+chicago,sure use,17008,20,2
+chicago,use search,16891,21,2
+chicago,eat drink,16645,22,2
+chicago,search feature,16606,23,2
+chicago,similar questions,16604,24,2
+chicago,asking similar,16572,25,2
+chicago,find responses,16561,26,2
+chicago,responses users,16560,27,2
+chicago,users asking,16560,28,2
+chicago,feature find,16560,29,2
+chicago,feel like,16381,30,2
+houston,gif giphy,7037,1,2
+houston,last year,6080,2,2
+houston,next year,4636,3,2
+houston,looks like,3679,4,2
+houston,feel like,3510,5,2
+houston,jalen green,3381,6,2
+houston,m sure,2619,7,2
+houston,seems like,2260,8,2
+houston,next season,2208,9,2
+houston,ve seen,2178,10,2
+houston,last season,2088,11,2
+houston,look like,2086,12,2
+houston,much better,2042,13,2
+houston,o line,2010,14,2
+houston,super bowl,1998,15,2
+houston,first round,1840,16,2
+houston,really good,1827,17,2
+houston,cj stroud,1802,18,2
+houston,free agency,1757,19,2
+houston,run game,1685,20,2
+houston,cap space,1638,21,2
+houston,re going,1620,22,2
+houston,young guys,1617,23,2
+houston,let go,1588,24,2
+houston,best player,1528,25,2
+houston,long term,1514,26,2
+houston,x b,1506,27,2
+houston,round pick,1474,28,2
+houston,makes sense,1418,29,2
+houston,feels like,1394,30,2
+los angeles,los angeles,47823,1,2
+los angeles,last year,34754,2,2
+los angeles,please contact,32230,3,2
+los angeles,questions concerns,31786,4,2
+los angeles,action performed,31758,5,2
+los angeles,bot action,31757,6,2
+los angeles,performed automatically,31756,7,2
+los angeles,message compose,31746,8,2
+los angeles,compose r,31746,9,2
+los angeles,moderators subreddit,31743,10,2
+los angeles,contact moderators,31741,11,2
+los angeles,automatically please,31740,12,2
+los angeles,subreddit message,31736,13,2
+los angeles,gif giphy,29547,14,2
+los angeles,feel like,26871,15,2
+los angeles,santa monica,24698,16,2
+los angeles,looks like,24607,17,2
+los angeles,m sure,24196,18,2
+los angeles,years ago,22539,19,2
+los angeles,make sure,22521,20,2
+los angeles,seems like,17636,21,2
+los angeles,ve seen,17362,22,2
+los angeles,re going,15219,23,2
+los angeles,sounds like,14664,24,2
+los angeles,d lo,14108,25,2
+los angeles,regular season,13708,26,2
+los angeles,ve never,13679,27,2
+los angeles,next year,13339,28,2
+los angeles,every time,12883,29,2
+los angeles,r lalist,12333,30,2
+new york,last year,63275,1,2
+new york,new york,61366,2,2
+new york,feel like,36007,3,2
+new york,next year,32621,4,2
+new york,looks like,30724,5,2
+new york,m sure,30248,6,2
+new york,gif giphy,26663,7,2
+new york,years ago,23575,8,2
+new york,seems like,21961,9,2
+new york,ve seen,20132,10,2
+new york,look like,19860,11,2
+new york,re going,18898,12,2
+new york,year old,16701,13,2
+new york,makes sense,15387,14,2
+new york,o line,15216,15,2
+new york,much better,15034,16,2
+new york,m saying,14751,17,2
+new york,sounds like,14645,18,2
+new york,contact moderators,14594,19,2
+new york,please contact,14222,20,2
+new york,every time,14208,21,2
+new york,action performed,14079,22,2
+new york,bot action,14078,23,2
+new york,performed automatically,14077,24,2
+new york,questions concerns,13997,25,2
+new york,message compose,13988,26,2
+new york,compose r,13988,27,2
+new york,moderators subreddit,13977,28,2
+new york,automatically please,13971,29,2
+new york,subreddit message,13969,30,2
+philly,r philadelphia,35943,1,2
+philly,post removed,35393,2,2
+philly,chat threads,34728,3,2
+philly,contact moderators,19291,4,2
+philly,please contact,19135,5,2
+philly,questions concerns,18938,6,2
+philly,moderators subreddit,18920,7,2
+philly,message compose,18920,8,2
+philly,compose r,18920,9,2
+philly,action performed,18919,10,2
+philly,bot action,18919,11,2
+philly,subreddit message,18918,12,2
+philly,automatically please,18918,13,2
+philly,performed automatically,18918,14,2
+philly,philadelphia questions,17714,15,2
+philly,error please,17505,16,2
+philly,please message,17482,17,2
+philly,removed error,17476,18,2
+philly,might better,17467,19,2
+philly,tuesday friday,17437,20,2
+philly,general chat,17437,21,2
+philly,still feel,17417,22,2
+philly,moving philadelphia,17379,23,2
+philly,re reading,17370,24,2
+philly,septa transit,17367,25,2
+philly,feel post,17367,26,2
+philly,better suited,17356,27,2
+philly,welcome r,17353,28,2
+philly,local events,17330,29,2
+philly,message mods,17327,30,2

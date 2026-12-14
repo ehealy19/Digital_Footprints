@@ -1,0 +1,329 @@
+CLUSTER 3 - REPRESENTATIVE AND OUTLIER POSTS
+================================================================================
+
+🎯 MOST REPRESENTATIVE (CENTER) POST:
+ID: 1dhv7ub
+City: new york
+Position: PC1=307.2, PC2=-4.0
+Distance from center: 22.6
+Sentiment: 1.000
+
+TEXT:
+--------------------------------------------------------------------------------
+> Upon arriving with the Tigers after being traded for Cecil Fielder, Ruben Sierra had told the Detroit media that the Yankees did not care about him. "All they care about over there is winning." Amen, thought Torre and his players. -- *Birth of a Dynasty: Behind the Pinstripes with the 1996 Yankees* by Joel Sherman and David Cone  
+ 
+Yankee fans may remember Ruben Sierra -- if they even remember him in pinstripes -- as [a jacked all-or-nothing designated hitter](https://i.imgur.com/hTgK2gO.png). But when he reached the majors in 1986, he was [a skinny 20-year-old centerfielder](https://img.beckett.com/images/items_stock/185223/3899366/3899387/front.jpg), a five-tool phenom heralded as "the next Roberto Clemente" and apparently bound for Cooperstown.  
+ 
+> "Before the age of 23 he had hit 69 home runs and driven in over 250 runs. That put him on pace to easily reach the 500-homer club and come close to 2,000 RBIs." -- Adam Ulrey in [Sierra's SABR.org biography]
+(https://sabr.org/bioproj/person/ruben-sierra/)  
+  
+Sierra had 20.6 bWAR by age 26, right behind Clemente, who had 21.0 at the same age. But while Clemente accrued 73.9 bWAR over the rest of his career, Sierra had just -3.8 over his final 13 seasons, including -1.5 bWAR in his two separate stints with the Yankees. His time in the Bronx is better remembered for his bombastic personality and [high leg kick](https://m.media-amazon.com/images/I/51Z0l8WNj-L._AC_UF1000,1000_QL80_.jpg) than his statistics.  
+  
+[Ruben Angel Sierra Garcia](https://www.baseball-reference.com/players/s/sierrru01.shtml) was born October 6, 1965, in Rio Piedras, Puerto Rico. His father died after a car accident when Sierra was just 4 years old; his mother worked as a hospital janitor. The family lived in the Jardines Selles projects, a rough neighborhood. He attended Liceo Castro High School, where he played baseball, basketball, and volleyball.  
+  
+Signed by a Rangers scout as an amateur free agent while still in high school, Sierra started slowly in the minors, hitting .242/.301/.330 in Rookie ball in 1983, .264/.331/.390 in A-ball in 1984, and .253/.297/.417 in Double-A in 1985. The important part was that he kept getting promoted, and never looked overmatched. The following year he broke out, hitting .296/.341/.519 in 209 plate appearances in the first two months of the season as a 20-year-old in Triple-A. That earned him a promotion to the majors on June 1. (Even though he played just 46 games in Triple-A that season, he was voted the top prospect in the American Association by a *Baseball America* end-of-season poll of the league's managers.)  
+ 
+In his [major league debut](https://www.baseball-reference.com/boxes/KCA/KCA198606010.shtml), Sierra was playing centerfield and batting fifth, right behind future Yankee Pete Incaviglia (16 plate appearances in 1997!). He grounded out to third in his first plate appearance in the Show, but in his second, he hit a three-run home run off Charlie Leibrandt. He walked his third time up, and doubled in his fourth. Talk about making a good first impression!  
+ 
+He struggled over the rest of the month, hitting .193/.228/.358 in 109 at-bats in June, but rebounded with a .294/.333/.510 second half to finish at .265/.302/.476 with 13 doubles, 10 triples, and 16 home runs. He was sixth in the A.L. Rookie of the Year voting, well behind winner (and future Yankee) Jose Canseco, who hit .240/.318/.457 with 33 home runs, 117 RBIs, and 15 stolen bases.  
+ 
+He was good but not great in 1987 and 1988, hitting .258/.301/.448 (100 OPS+) across those two seasons, but in 1989 he finally broke out, hitting .306/.347/.543 with 35 doubles, 14 triples, 29 home runs, and 119 RBIs (5.9 bWAR); he led the league in games played, triples, RBIs, slugging percentage, and total bases. He won the Silver Slugger, an All-Star, and *The Sporting News* A.L. Player of the Year.  
+ 
+But he finished second in the A.L. MVP to Robin Yount (.318/.384/.511, 21 HR, 103 RBI, 5.8 bWAR).  
+ 
+It was a very close vote between the two, and the conventional wisdom was the 33-year-old Yount got the award because he was a veteran with more name recognition, and because of defense -- Yount was a Gold Glove-winning center fielder, while Sierra was a right fielder whose future as a designated hitter was already apparent.  
+ 
+Sierra hinted he lost out because he was a dark-skinned Latino, a charge he would make repeatedly throughout his career about various perceived slights.  
+ 
+(By bWAR, the winner should have been… Rickey Henderson, who had 8.7 splitting his season between the Yankees and A's.)  
+  
+Everyone thought the 23-year-old Sierra would have many more chances to win an MVP in the future. But as it turned out, he'd never again finish in the top five; he had just two more years where he got any votes at all, finishing eighth in 1991 and 23rd in 1994. In fact, he had just three more All-Star seasons. Over his next three years in Texas, Sierra was pretty good, including a .307/.357/.502 (138 OPS+) line in 1990, but never seemed to live up to the lofty expectations put upon him. Texas Rangers President Tom Schieffer said the team tried to make Sierra a star, but he was reluctant to go to community events and didn't seem very fan friendly. “It’s very difficult to get someone who won’t sign autographs to be popular in the community," Schieffer said. On the field, the Rangers were disappointed with Sierra's perceived lack of hustle on defense and focus on personal achievements instead of team wins.  
+ 
+On August 31, 1992, the Rangers traded the 26-year-old phenom and impending free agent to the Oakland Athletics with pitchers Jeff Russell and Bobby Witt (Sr.) and reportedly $400,000 in cash for the 28-year-old Canseco, widely regarded as one of the best players in baseball at the time. The *Los Angeles Times* called the trade "a stunning gamble" for the A's, who thought they needed pitching to lock down their fourth A.L. West title in five seasons. (The A's did win the West, but they lost in the A.L.C.S. to the Toronto Blue Jays, who that year won their first of back-to-back World Series titles.) In the post-season for the first time, Sierra went 8-for-24 with two doubles, a triple, and a home run, with a series-leading seven RBIs in the six games.  
+ 
+After the trade, Sierra blasted the Rangers, saying he'd wanted to spend his entire career with them and was unhappy about the trade.  
+ 
+> “This year I learned baseball is a business. You won’t always get treated right, and so you just have to keep going where you can make money. I did not always feel that way.”  
+ 
+After the season, the A's signed Sierra to a five-year, $28 million contract. After signing, Sierra blasted the Rangers again. “The Rangers don’t want a Latin having all the records in their book,” he said, adding: "They don’t want to have anybody of dark skin, a Latin player, being the big man on the team.”  
+ 
+It was a curious accusation against a team that had just traded him for a Latin player in Jose Canseco, and had a lineup that featured Ivan Rodriguez, Rafael Palmeiro, Juan Gonzalez, and Julio Franco. It definitely added to Sierra's quickly growing reputation as a malcontent.  
+ 
+The following year, 1993, Sierra played in 158 games but hit just .233/.288/.390, with 22 home runs, 25 stolen bases, and 101 RBIs. Just a year after blasting the Rangers, now he was lamenting no longer being there. "I don't have guys like Will Clark or Jose Canseco behind me," he said. "I don't have anybody like Rafael Palmeiro or Julio Franco like I had in Texas."  
+ 
+In 1994, he hit .268/.298/.484 (106 OPS+) and was voted to the All-Star team for the third and final time in his career. Once again, there were the same complaints: he didn't hustle, he only cared about himself, and he was difficult to deal with. Tension between Sierra and the A's finally reached the breaking point on May 31, 1995.  
+ 
+Since acquiring Sierra, A's manager Tony La Russa and GM Sandy Alderson had been imploring him to stop swinging at pitches out of the strike zone; that the lack of protection in the lineup that Sierra was complaining about meant that pitchers were trying to pitch around him. But Sierra was so impatient at the plate that he was getting himself out. (In 1,560 plate appearances with the A's, Sierra had just 113 walks.)  
+ 
+Sierra disagreed and told reporters: "I'm not going to make a mark taking a walk." He also blasted Alderson with the old "he never played the game" line: "I just want him to put on the uniform and go to home plate and play baseball, and I want to be the pitcher, so the first pitch I'm going to throw is going to be over his head. And see what happens. See how he feels when he plays there 162 games a year."  
+ 
+Finally, on May 31, 1995, La Russa fired back.  
+ 
+> "We've got a term for that in baseball - V.I. Village idiot. Every time he opens up his mouth, he makes more of a fool of himself." -- Tony La Russa  
+ 
+"My answer to Ruben is, show me where you won, show me what you've won," La Russa said. "From what I've seen, he doesn't understand what winning is all about. He ought to get off his goddamn high horse and realize you're accountable."  
+ 
+He said Sierra was only concerned about his stats -- home runs and RBIs -- and not winning.  
+ 
+"I've given Ruben a lot of slack," La Russa said. "He's not a bad guy, just a guy who's fallen into that trap -- stats, stats, stats. Sandy has put together winning clubs. And here you've got a guy who hasn't won his first ring . . . there's so much arrogance. You've got to be nuts. You've got to be an idiot. Personal stats, that's a B.S. way to play baseball. I'll never accept it."  
+ 
+Sierra blamed the media, saying he'd been misquoted, and that he'd never said that he wanted bean Alderson, only that Alderson didn't know what it was like to have a ball thrown at your head. "I don't know if he's played baseball," Sierra added. "I've never seen a baseball card of his." (La Russa thought Ruben's implication that Alderson would be intimidated by major league pitching was ridiculous, noting Alderson was a Marine who served in Vietnam. "If Ruben goes to Vietnam he'd be alternating between vomiting or shitting his pants," La Russa fumed.)  
+ 
+Meanwhile, in the Bronx, the New York Yankees had a similar headache with Danny Tartabull, who on June 9 had told reporters "a new surrounding might be fine for me" after owner George Steinbrenner had questioned his desire to play. (Tartabull's availability had been limited all season long due to back spasms and a rib cage injury.) Steinbrenner told GM Gene Michael to make it happen.  
+ 
+But by all accounts Tartabull was untradable. He was 32 years old, pretty much a full-time designated hitter, and he was in the fourth year of a five-year, $25 million contract -- for context, when he signed it in 1991, Tartabull was the second-highest paid player in baseball history, behind only Bobby Bonilla of the Mets at five years, $29 million. And while early on he had put up some good numbers in New York and had [a funny *Seinfeld* appearance](https://www.youtube.com/watch?v=sTQvIq0ritI), by the end of July he was hitting .224/.335/.380 (87 OPS+) and was booed at Yankee Stadium just about every time he came up to the plate.  
+ 
+"If you can trade Tartabull," Yankee manager Buck Showalter told Michael, "I will kiss your butt at home plate."  
+ 
+But Michael was confident he could do it. According to *The Yankee Way: The Untold Inside Story of the Brian Cashman Era* by Andy Martino, Michael had a strategy when it came to situations like this: trade one "untradeable" player for another.  
+ 
+> "Stick used to keep a list in his back pocket called 'Other People's Problems.' His point to me was you could trade anybody if you didn't care what you were getting back. Because there's some people that have problems as bad, if not worse, than yours." -- Buck Showalter  
+ 
+On July 28, Michael walked into Showalter's office and started unbuckling his pants. (Apparently the kiss wasn't to be delivered at home plate after all.)  
+ 
+Showalter immediately got the joke. "Wait a minute," he said. "Who did you get for him?"  
+ 
+"No, no, no, no," Michael laughed. "That wasn't part of the deal."  
+ 
+Michael had traded Tartabull for an other people's problem: Ruben Sierra.  
+ 
+Sierra made his Yankee debut on [July 29](https://www.baseball-reference.com/boxes/MIN/MIN199507290.shtml) in Minnesota, batting third as the designated hitter. In his first at-bat as a Yankee, he struck out against Brad Radke. His second time up, in the 4th inning, he singled off Radke and scored on a bases loaded double by [previously forgotten Yankee Mike Stanley](https://np.reddit.com/r/NYYankees/comments/16lu6be/no_game_today_so_lets_remember_a_forgotten_yankee/) to give the Yankees a 3-2 lead they wouldn't give back; David Cone got the win and John Wetteland the save.  
+ 
+Ruben's best game came about a week later, on August 8: he went 3-for-5 with a double, a home run, and a career-high seven RBIs in an [11-4 win over the Orioles](https://www.baseball-reference.com/boxes/NYA/NYA199508080.shtml). Overall, he hit .260/.322/.428 in 215 at-bats. But even so, he couldn't help stirring the pot; it was later revealed Sierra's agent had called Buck Showalter to pass along his client's complaints about not getting enough playing time.  
+ 
+That October he played in his second post-season, going 4-for-23 (.174) with two home runs (including [this one](https://youtu.be/vjFu58bZKw4?si=bIGKFV0879i0O2H5)) and five RBIs in the five-game series against the Seattle Mariners that we aren't going to talk about.  
+ 
+But by the following year, Sierra was again in trouble with a Hall of Fame manager. Ruben said that Joe Torre had told him he and Tim Raines would platoon that season in left field, but Sierra had just five outfield appearances over the first two months of the season as he was primarily used as a DH while Raines platooned in left with Gerald Williams. ("Ice" hit .270/.319/.433 in 258 plate appearances while showing great range in Yankee Stadium's spacious left field; Sierra hit .258/.327/.403 in 360 PA while looking like he should be a DH.) Sierra complained to the media, calling Torre a liar.  
+ 
+> "He lied to me about playing the outfield. He said that in spring training. I lost 18 pounds to play the outfield and I haven’t seen that yet. I don’t like people lying to me." -- Ruben Sierra  
+  
+“I’m sorry he feels that way,” Torre said. “It is strong. I don’t think I lied to him. . . . I don’t think I guaranteed anything as far as him playing in the outfield. I told him this spring I would get him to play some outfield, and he did. . . . He played well in the outfield, but when you look to compare the defensive abilities of other guys in this lineup, you can’t do that [with Sierra] right now.”  
+ 
+Sierra would eventually see more time in the outfield as the season went on, particularly after Tim Raines missed time with a pulled hamstring. But behind the scenes, Torre went to new Yankee GM Bob Watson and told him he wanted Sierra off the team. The "other people's problem" had become the Yankees' problem.  
+ 
+On July 31, 1996, Sierra was traded to the Tigers, along with 1993 1st round pick Matt Drews in exchange for veteran Cecil Fielder. It definitely worked out; Sierra had an 83 OPS+, while Fielder would post a 108 OPS+ over the rest of the season in his XXL pinstripes... not to mention .391/.440/.478 in 25 plate appearances in the six-game World Series win over the Atlanta Braves.  
+ 
+Ironically, Sierra did help the Yankees one last time in 1996, albeit inadvertently. On [September 11](https://www.baseball-reference.com/boxes/DET/DET199609110.shtml), the Yankees were battling the Orioles for 1st place in the A.L. East. They were playing the Tigers in Detroit, and the score was 3-3 in the top of the 7th inning. Baltimore would win that night, so a Yankee loss would put the O's just 1 1/2 games out.  
+ 
+With Derek Jeter on third and Bernie Williams on second, Paul O'Neill came up to the plate with two outs and hit a routine fly ball to left field. Sierra settled under it... and dropped it! Both runners scored to give the Yankees a two-run lead in what was eventually a 7-3 Yankees win. The Orioles never got within two games of the lead again.  
+ 
+> "It is corny to say destiny, but Ruben dropping the ball after we traded him... come on!" -- Jim Leyritz  
+ 
+Following the magical 1996 season, Joe Torre wrote a book. In *Chasing the Dream*, he called Sierra "the toughest guy I ever had to coach." Echoing La Russa's words, Torre said Sierra only cared about his own stats and not winning as a team.  
+ 
+After the book came out, Sierra -- who had already been traded by the Tigers to the Reds, his fourth organization in three years -- blasted Torre.  
+ 
+> "I wasn't sorry; I was telling the truth. But people aren't going to believe me because I'm Puerto Rican. They think I'm a troublemaker, just because I want to play every day."  
+ 
+Sierra also said that the '96 Yankees didn't need Torre to win. "The players do the great job, not Joe Torre. Joe Torre doesn't play. The guys play and do the great job. That team could play by itself. They don't need no manager. They made him look like a hero. The players were the heroes."  
+ 
+Torre and the Yankees won three straight World Series between 1998 and 2000. Sierra, meanwhile, continued to run out of chances. The Reds released him a month into the 1997 season, and he signed a minor league contract with the Blue Jays, but they cut him a month later. That off-season, he signed with the White Sox, but they released him two months into the 1998 season and he signed a minor league contract with the Mets.  
+ 
+In 1999, he played in the independent Atlantic League, hitting .294/.377/.555 in 422 at-bats; after the season, he signed with the Indians, but they cut him in spring training. He then went to the Mexican League, hit .355/.438/.565 in 62 at-bats, and then he went back to where it all began.  
+ 
+Now 34 years old, Sierra had been with nine major league organizations in 14 years, plus the Atlantic City Surf and the Langosteros de Cancun. Over the last three seasons, "the next Clemente" had a total of 212 at-bats in the majors, with a 73 OPS+. His career appeared to be all but over.  
+  
+But on the strength of those 62 at-bats in the Mexican League, the Texas Rangers -- the team he had blasted as racist for trading him -- signed him to a minor league contract and invited him to spring training. In March, Sierra sought out Torre before a game and had a heart-to-heart.  
+ 
+>  “I apologized for anything I did before when I was immature. The years have passed and you understand the way things have to go and now I’m a different guy.”  -- Ruben Sierra  
+ 
+Sierra opened the year in the minors, and hit .326/.398/.522 in 439 at-bats with the Oklahoma RedHawks. In a September call-up he hit .233/.281/.283 in 60 at-bats. It wasn't much, but enough for the Rangers to bring him back in 2001. Again starting the year in Triple-A, he hit .266/.337/.404 over the first month and the Rangers called him back up to the Show after former Yankees Chad Curtis and Ricky Ledee went down with injuries. Ruben hit .291/.323/.561 in 344 at-bats to win the 2001 A.L. Comeback Player of the Year Award.  
+ 
+(That 2001 Rangers team was loaded with Yankees. In addition to Sierra, Curtis, and Ledee, they had Randy Velarde and Kenny Rogers, and future Yankees Alex Rodriguez and Ivan Rodriguez. The team started the year with Johnny Oates as manager, a Yankee backup catcher from 1980 to 1981; he was fired and replaced with Jerry Narron, who was a Yankee backup catcher in 1979. And Bucky Dent was the team's bench coach!)  
+ 
+In 2002, Sierra signed with the Mariners as a free agent, hit .270/.319/.418 in 419 at-bats, and then returned to the Rangers in 2003. (Former Yankee manager Buck Showalter was now the Rangers manager, and he said he had fond memories of his time with Ruben in the Bronx.) Over the first two months of the season, he hit .263/.333/.398... and then something that seemed unthinkable after the 1996 season happened.  
+ 
+He was traded back to the Yankees!  
+ 
+The headline in the *New York Daily News* read ONE RUBEN TORRE DIDN'T ORDER, but others reported GM Brian Cashman made sure before he pulled the trigger that Torre was OK with the trade (Sierra for 26-year-old minor league outfielder Marcus Thames, a future Yankees hitting coach).  
+ 
+The *Daily News* asked Torre if he thought the June 6 trade for Sierra was George Steinbrenner's way of “sending a message” to Torre, whose Yankees had started the year 21-6 but had gone 11-17 in May.  
+ 
+> “I’d hate to think someone would do that to me, a nice, mild-mannered person.” -- Joe Torre  
+ 
+Torre said he harbored no hard feelings toward Sierra and that he'd had much bigger public feuds with Jim Leyritz and David Wells that had been forgiven.  
+  
+Still a switch-hitter but better against righties than lefties, Sierra was platooned at DH and occasionally in outfield, and hit .276/.323/.437 (100 OPS+) in 174 at-bats. Back in the post-season for the first time since 1995, he was used only as a pinch hitter, going 2-for-8 with one home run and three RBIs, including a two-out triple in [Game 4 of the World Series](https://youtu.be/6BISblF8qzM?si=AqSxYOwfznqRJ27q). By all accounts he was truly a different player, one who accepted whatever role the Yankees gave him and tried his best to do his job.  
+ 
+> "In the clubhouse, Ruben has been a positive influence. On the field, he still has that swagger. He feels like he's going to get the big hit. And he's been working hard. I don't want to say he's trying to make the most out of a second opportunity, but this time around he really wants to make this work." -- Alex Rodriguez  
+  
+Sierra returned to the Yankees on one-year deals in 2004 and 2005, hitting .239/.285/.426 (85 OPS+) in 477 at-bats across the two seasons. In the postseason, he went 7-for-21 with two RBIs in the 2004 ALCS against the Red Sox, and 1-for-3 with an RBI in the 2005 ALDS against the Angels. He had another huge post-season moment in the 2004 ALDS against the Twins, hitting a [three-run game-tying home run](https://www.youtube.com/watch?v=DNWeVLBhG4s) in the top of the 8th of Game 4!  
+
+He ended his career with the Minnesota Twins at age 40, hitting .179/.273/.214 before getting released in June. The Mets, with a double-digit lead in the N.L. East, offered him a contract as they prepared for the postseason, but Sierra declined to remain in Puerto Rico with his mother, who was ill.  
+ 
+Near the end of his career, Sierra lamented not making the most of his talent when he was younger:  
+
+> "I should have made the Hall of Fame. I know I should have 2,600 hits right now or 400 home runs. I just want to play the best I can do right now. I know I can do it and finish strong in my career." -- Ruben Sierra in 2003  
+
+Sierra didn't make it to Cooperstown, but in 2009 he was [inducted into the Texas Rangers Hall of Fame](https://www.si.com/mlb/rangers/news/charlie-hough-ruben-sierra-texas-hall-fame-jackets-mlb) so he has that going for him.  
+ 
+After baseball, Ruben toured and released albums as [a salsa singer](https://www.youtube.com/watch?v=orDEuXURH7Y)!  
+ 
+**Rambling about Ruben**  
+  
+* Sierra's nickname with the Rangers was *El Caballo* -- "The Horse" -- because of his strength and stamina. According to [Rangers Today](https://rangerstoday.com/texas-rangers-ruben-sierra-oakland-yankees-clemente-puerto-rico/), he set the Rangers franchise record by playing in 325 straight games.  
+ 
+* But his iron horse status didn't last long. Over the years Sierra struggled with a variety of odd ailments. He ended his consecutive games played streak -- at the time the second-longest streak in baseball, behind only Cal Ripken Jr. -- by [falling down an escalator in a mall](https://www.latimes.com/archives/la-xpm-1990-05-22-sp-468-story.html). He missed time in 1992 when he came down with [chicken pox](https://www.latimes.com/archives/la-xpm-1992-08-31-sp-6055-story.html). And he tore his right biceps in 2005, and his left biceps in 2006!  
+ 
+* Sierra also was called *El Indio* -- "The Indian" -- and that's the name of [the salsa album he released in 1997](https://www.allmusic.com/album/el-indio-mw0000092450). In the early 1990s, George W. Bush's 9-year-old daughter Barbara named the family's black cat India in honor of Sierra. (At the time, W. was managing general partner of the Texas Rangers.)  
+ 
+* Ruben was a right-handed hitter when he was signed by the Rangers; he didn't learn how to be a switch hitter until he was with the Burlington Rangers in A-ball. In his first minor league at-bat as a left-handed hitter, he doubled off the wall.  
+ 
+* Sierra was so mad about losing the 1989 A.L. MVP that he bulked up all winter lifting weights to put on muscle and become more of a home run hitter. Rangers manager Bobby Valentine later said when he saw the muscle-bound Sierra show up to spring training in 1990, he assumed he was on steroids. But unlike [David Ortiz](https://www.boston.com/sports/boston-red-sox/2009/07/30/report_ortiz_ra/), Sierra apparently didn't appear on the 2003 steroids list; nor was he named in the [Mitchell Report](https://en.wikipedia.org/wiki/List_of_Major_League_Baseball_players_named_in_the_Mitchell_Report).  
+ 
+* The only other major leaguer to attend Liceo Castro High School was Luis Alicea, primarily an infielder with the Cardinals in the 1990s. Alicea later was a first base coach for the Red Sox and Mets.  
+ 
+* Until 2012, no Texas Ranger had homered in his first plate appearance, so Sierra's home run in his second plate appearance was the franchise record. Jurickson Profar finally surpassed him when he homered in his first plate appearance on September 2, 2012.  
+ 
+* The Rangers fed into the "next Clemente" hype during Sierra's sophomore season by switching his number from \#3 to \#21, Clemente's number. When he got to the Yankees in 1995, Sierra l told Joe Torre to get him \#21 from Paul O'Neill, who had worn it since coming up as a rookie with the Reds in 1985 and then with the Yankees since 1993. Torre declined.  
+  
+* In fact, in 1997, Sierra (then with the Reds) told Jack Curry (then with the *New York Times*) that the Yankees should have been starting him in right field in 1996 over O'Neill, who hit .302/.411/.474 in 660 plate appearances that season, compared to Sierra's .258/.327/.403 in 360 PA. O'Neill was not only a better hitter, but also a better outfielder. Sierra disagreed, saying he couldn't play defense "like Ken Griffey Jr." if he was the designated hitter.  
+ 
+* Instead of getting \#21 from O'Neill, Sierra wore \#25 with the Yankees in his first stint with the team, then \#24 from 2003 to 2004. In 2005, he wore \#28.  
+ 
+* Currently worn by Gleyber Torres, \#25 also was worn by Jason Giambi (2002-2008), Joe Girardi (1996-1999), Tommy John (1979-1982, 1986-1989), Don Baylor (1983-1985), Joe Pepitone (1962-1969), and in 1952 by [previously forgotten Yankee Jackie Jensen](https://np.reddit.com/r/NYYankees/comments/13xfy09/no_game_today_so_lets_remember_a_forgotten_yankee/).  
+ 
+* Alex Verdugo wears \#24 this year, but before him it was worn by Gary Sanchez (2016-2021), Robinson Cano (2006-2013), Tino Martinez (1996-2001, 2005), Kevin Maas (1990-1993), Rickey Henderson (1985-1989), and [previously forgotten Yankee Al Downing](https://np.reddit.com/r/NYYankees/comments/zgxwdj/no_game_until_february_25_so_lets_remember_a/).  
+ 
+* And \#28 is currently worn by Austin Wells, and before that Josh Donaldson. Manager Joe Girardi switched from \#27 to \#28 after winning the Yankees' 27th championship in 2009 and wore it until 2017. Others who have worn it include Scott Kamieniecki (1993-1996), Sparky Lyle (1972-1976), Art Ditmar (1957-1961), and [previously forgotten Yankee Myril Hoag](https://np.reddit.com/r/NYYankees/comments/v6342x/no_game_today_so_lets_remember_a_forgotten_yankee/).  
+ 
+* After playing for the Norfolk Tides in 1998, the Atlantic City Surf in 1999, and the Langosteros de Cancun in 2000, Sierra said his 9-year-old son Ruben Jr. asked why he couldn't watch his dad play baseball on TV anymore. "That made me want to cry," Sierra recalled. "It was a tough time in my life, a tough situation. I was going to do whatever I had to do to come back. I had to follow the rules."  
+ 
+* After re-acquiring Sierra on June 6, 2003, sportswriter Joe Sheehan said the Yankees would have been better off promoting Fernando Seguignol, a 28-year-old switch-hitter who at the time was hitting .303/.391/.592 in Columbus. "He'd be a much better gamble than Sierra, much less likely to be disruptive, and a lot easier to walk away from if he didn't pan out," Sheehan wrote. Was he right? We'll never know; a September call-up with the Yankees that year, Seguignol went 1-for-7 with a walk in five games. The following year he went to Japan and hit .305/.413/.657 with the Nippon Ham Fighters.  
+ 
+* At the end of every season, Torre appointed a player as "honorary manager," and on October 3, 2004, he gave the honor to Sierra. It was a particularly special selection by Torre, given their past history together. Sierra decided to act the part by hiking up his pants to his belly button, tilting back his hat, and walking like an old man -- his Joe Torre impression.  
+ 
+* According to *Clubhouse Confidential* by former Yankee bat boy and clubbie Luis "Squeegee" Castillo, Sierra was "the most extravagant Yankee," wearing lots of flashy jewelry. Castillo said Sierra took him to East 57th Street where they entered "a store that had as much security as Fort Knox." The owner showed Sierra some diamond-studded wristwatches. "The price tags on these beauts were in the neighborhood of $100,000," Castillo wrote. "'Yeah, I want this one,' Ruben said. He didn't even haggle over the price." A few weeks later, Sierra and Castillo were in another jewelry store, and Sierra noticed Castillo checking out a $1,000 necklace. "When he got back in his Bentley, he handed me a box. 'Here, kid,' he said. 'I want you to have this.' It was the necklace."  
+ 
+* Castillo said it was a night out with Ruben that got him fired. They were at a bar in University Heights when a guy threw a drink at a girl, but missed and hit Ruben. Soon there was a fight, with Ruben getting punched in the mouth and Castillo a black eye. A nightclub brawl could result in a suspension, but fortunately Sierra and Castillo escaped without the authorities getting involved. At the Stadium the next day, a Yankee official noticed Sierra's split lip and asked him what happened, and Sierra said he hit himself in the face while opening a car door. The excuse was laughably implausible, and Sierra worried the Yankees would see Castillo's black eye -- equipment manager Rob Cucuzza had seen Castillo leave with Sierra to go clubbing after the game -- and realize they must have been in a fight. Sierra called Castillo and asked him not to come into work until his face looked better. Castillo stayed home, claiming his grandmother died, but the next day his eye still looked bad, and he called out again. Eventually the Yankees fired him.  
+ 
+* Sierra's son, Ruben Sierra Jr., was drafted by the Rangers in the sixth round of the 2009 draft. He hit .236/.286/.340 across four minor league seasons and was out of baseball by age 22.  
+ 
+> “Anybody wants to be on the Yankees, on a winning team.” -- Ruben Sierra after rejoining the Yankees in 2003  
+ 
+Sierra's story is like a Shakespearean tragedy, a rise and fall and rise again, a young man of great promise who, almost too late, became a team player. A lesson worth learning and a Yankee worth remembering! 
+--------------------------------------------------------------------------------
+
+
+⚠️  OUTLIER POST:
+ID: 1433sx5
+City: philly
+Position: PC1=239.1, PC2=100.7
+Distance from center: 105.3
+Sentiment: 0.999
+
+TEXT:
+--------------------------------------------------------------------------------
+Hey everyone, I'm a looking college student looking to ease access to local politics in our community. I wanted to share with all of you a project I am working on to inform and connect Philly residents and communities with their local government by creating and distributing a weekly newsletter summarizing Philadelphia City Council meetings. My goal is to make important government proceedings accessible so busy people can understand what is going on in their city and how they might be affected by new policies. If anyone is interested in a quick digestible update on the Philadelphia government I have included my newsletter and the link to get **free** weekly information about local issues important to life in Philadelphia. Previous suggestions have been super helpful so any and all feedback is appreciated!
+
+If you want these newsletters sent to your email inbox, fill out this link! [https://docs.google.com/forms/d/e/1FAIpQLScNRmA31Loz25rSn55FCtVZ1KdX5Xk\_YDD5qyYH1sfOy8fkVA/viewform](https://docs.google.com/forms/d/e/1FAIpQLScNRmA31Loz25rSn55FCtVZ1KdX5Xk_YDD5qyYH1sfOy8fkVA/viewform)
+
+This newsletter is from 5/25/23. I will post the last one sometime soon and continue to post them weekly as they come out!
+
+Philadelphia City Council Meeting — 5/25/2023
+
+Meeting length: 1 hour and 58 minutes
+
+Notable Legislation
+
+* Amendments to The Philadelphia Code ([230435](https://phila.legistar.com/LegislationDetail.aspx?ID=6229661&GUID=0FE84888-4E53-4A38-9FBD-0923E88719E5&Options=ID%7CText%7C&Search=), [230437](https://phila.legistar.com/LegislationDetail.aspx?ID=6229663&GUID=F0392F66-B3D6-48E3-BB82-86B1900AE710&Options=ID%7CText%7C&Search=), [230440](https://phila.legistar.com/LegislationDetail.aspx?ID=6229666&GUID=73087396-7DF7-4E96-A9CD-DD630AAD27EE&Options=ID%7CText%7C&Search=), [230443](https://phila.legistar.com/LegislationDetail.aspx?ID=6229671&GUID=3DC169B4-5E29-479B-9C9F-8AB1014C2AB6&Options=ID%7CText%7C&Search=), [230448](https://phila.legistar.com/LegislationDetail.aspx?ID=6229680&GUID=2203AE4B-F7A6-4733-9113-1782EBDF680A&Options=ID%7CText%7C&Search=), [230454](https://phila.legistar.com/LegislationDetail.aspx?ID=6229686&GUID=13424794-9F25-40C5-A865-A0B0D10ED2F7&Options=ID%7CText%7C&Search=), [230455](https://phila.legistar.com/LegislationDetail.aspx?ID=6229687&GUID=8F79A0B9-B974-48B9-A0E5-605369FB59B8&Options=ID%7CText%7C&Search=), 220865, [230152](https://phila.legistar.com/LegislationDetail.aspx?ID=6048734&GUID=BC3305C0-B457-4DB3-B2D4-6BF80FC7CCE6&Options=ID%7CText%7C&Search=230152))
+* 2024 Fiscal Budget 
+* Improving Residential Housing
+   * Applications for Affordable Housing Grants
+   * Neighborhood improvement programs
+
+Communications from Mayor Kenny 
+
+* Signed: 
+   * Bill No. [230251](https://phila.legistar.com/LegislationDetail.aspx?ID=6116286&GUID=885A38D3-8D58-4099-BBAF-92F9A58802D9&Options=ID%7CText%7C&Search=230251)
+      * Approval and specification of the financial aspects regarding a neighborhood transformation. 
+   * Bill No. [221017](https://phila.legistar.com/LegislationDetail.aspx?ID=5969578&GUID=CB90781E-6822-4F4C-BB80-750747C9FF8B&Options=ID%7CText%7C&Search=221017) and Bill No. [221018](https://phila.legistar.com/LegislationDetail.aspx?ID=5969579&GUID=17C19E32-8442-4435-AFF7-FEB4DBA7FC4C&Options=ID%7CText%7C&Search=221018)
+      * All relating to terms of the Preservation of Affordable Housing Chapter
+   * Bill No. [230127](https://phila.legistar.com/LegislationDetail.aspx?ID=6040601&GUID=2E3BF47E-8C29-4F6C-8F11-275D56E9137B&Options=ID%7CText%7C&Search=230127)
+      * Amending The Philadelphia Code: Compensation for Members of Boards, Commissions, Committees, and Councils,
+* Transmitting for Consideration: 
+   * Authorizing the Philadelphia Land Bank to dispose of 1625-41 North 10th Street located in the[ 5th Councilmanic District](https://phila.legistar.com/LegislationDetail.aspx?ID=6229749&GUID=FE0203C9-835C-4E05-A0DD-964E6EDBF1C6&Options=ID%7CText%7C&Search=). 
+   * Authorizing the Philadelphia Land Bank to dispose of 372, 702 Cantrell Street, 613, 625, 723 Mercy Street, 737 Tree Street, 535, 537, and 602 Winton Street located in the [1st Councilmanic District](https://phila.legistar.com/LegislationDetail.aspx?ID=6229750&GUID=2A155C6F-4268-4C18-8946-5ED74C909B57&Options=ID%7CText%7C&Search=).
+   * Deeds for 2335 & 2337 N. 6th Street in the Seventh Councilmanic District sent and executed by the [proper authorities](https://phila.legistar.com/LegislationDetail.aspx?ID=6229751&GUID=793B0361-DF40-41F8-9F8C-42EA76D0AA66&Options=ID%7CText%7C&Search=).  
+   * Authorizing the Director of Planning and Development to apply for [housing-related](https://phila.legistar.com/LegislationDetail.aspx?ID=6229752&GUID=4EFD980C-4DBB-4092-A1D7-7B2F595DB511&Options=ID%7CText%7C&Search=) grants and programs to help the Philadelphia community. 
+   * Authorizing the [City ](https://www.phila.gov/departments/city-treasurers-office/)Treasurer to enter into an [agreement](https://phila.legistar.com/LegislationDetail.aspx?ID=6229753&GUID=AAAD7E6D-D48A-462B-B07B-FAA8AEC6BB80&Options=ID%7CText%7C&Search=) with Citizens Bank National Association for the provision of payroll banking services.
+   * [Approving](https://phila.legistar.com/LegislationDetail.aspx?ID=6229754&GUID=555EF87A-FA5C-4A82-B191-ADD87EEDE747&Options=ID%7CText%7C&Search=) the Fiscal Year [2024 Capital Budget](https://www.phila.gov/2023-03-02-mayor-proposes-fiscal-year-2024-budget-and-five-year-plan/#:~:text=The%20proposed%20FY24%20operating%20budget,on%20increases%20for%20City%20workers.).
+   * Approving the Rebuild Project Statement for Fiscal Year [2024](https://www.phila.gov/2023-03-02-mayor-proposes-fiscal-year-2024-budget-and-five-year-plan/#:~:text=The%20proposed%20FY24%20operating%20budget,on%20increases%20for%20City%20workers.).
+   * [Approving](https://phila.legistar.com/LegislationDetail.aspx?ID=6229756&GUID=3C38BB47-E0BF-4CA9-8E41-46312A138F2B&Options=ID%7CText%7C&Search=) the Supplemental Service Agreement between the City and the Philadelphia Redevelopment Authority.
+      * Relating to the financing of a home repair program
+   * Authorizing the City to enter into an [Intergovernmental Cooperation Agreement](https://www.picapa.org/).
+   * recommendation of the City Planning Commission on the following bills: 
+      * Bill No. [230302](https://phila.legistar.com/LegislationDetail.aspx?ID=6176540&GUID=8833D4C9-D295-42E0-8213-606D9D72A726&Options=ID%7CText%7C&Search=230302) \- 45 days Bill No. [230276](https://phila.legistar.com/LegislationDetail.aspx?ID=6169252&GUID=D93CF27B-C738-4ED9-BFD3-B0ED7E7D9A22&Options=ID%7CText%7C&Search=230276) Bill No. [230306](https://phila.legistar.com/LegislationDetail.aspx?ID=6176544&GUID=E9A4F035-A2AC-45BB-AFF0-4B80D01901F3&Options=ID%7CText%7C&Search=230306) Bill No. [230307](https://phila.legistar.com/LegislationDetail.aspx?ID=6176545&GUID=4E3AF893-CAEB-4EAA-A0B3-25B8D84EECA3&Options=ID%7CText%7C&Search=230307) Bill No. [230308](https://phila.legistar.com/LegislationDetail.aspx?ID=6176546&GUID=01E97EEB-AE8A-42B8-84FC-A614647DFEEA&Options=ID%7CText%7C&Search=230308) \- Not for approval Bill No. [230318](https://phila.legistar.com/LegislationDetail.aspx?ID=6188136&GUID=7B27980D-BAB9-4D42-9584-896CEA6F856D&Options=ID%7CText%7C&Search=230318) \- Not for approval Bill No. [230319](https://phila.legistar.com/LegislationDetail.aspx?ID=6188137&GUID=C3C4FCE5-C4B9-4AAA-BCF5-DDAC0A652EF8&Options=ID%7CText%7C&Search=230319) \- Not for approval Bill No. [230322](https://phila.legistar.com/LegislationDetail.aspx?ID=6188140&GUID=FCDBB252-B8A9-433E-9BB6-99817675708F&Options=ID%7CText%7C&Search=230322) Bill No. [230323](https://phila.legistar.com/LegislationDetail.aspx?ID=6188141&GUID=09E12E55-A5F2-4FF2-A5FF-E2691875E85D&Options=ID%7CText%7C&Search=230323) Bill No. [230325](https://phila.legistar.com/LegislationDetail.aspx?ID=6188143&GUID=1B0D433B-2E42-442D-9A37-9CF053FE6CF6&Options=ID%7CText%7C&Search=230325) Bill No. [230326](https://phila.legistar.com/LegislationDetail.aspx?ID=6188144&GUID=01A3D2B7-4D87-4E9B-AF7F-E9069634B483&Options=ID%7CText%7C&Search=230326) Bill No. [230327](https://phila.legistar.com/LegislationDetail.aspx?ID=6188145&GUID=B6079D38-CF75-4994-BF46-1519D2C2D2CD&Options=ID%7CText%7C&Search=230327) Bill No. [230360](https://phila.legistar.com/LegislationDetail.aspx?ID=6195839&GUID=DEACAC77-A97A-42B1-BEC8-BC164E0DC3B3&Options=ID%7CText%7C&Search=230360). 
+
+Bills Introduced:
+
+* Amending [The Philadelphia Code](https://codelibrary.amlegal.com/codes/philadelphia/latest/philadelphia_pa/0-0-0-262986), “[Contracts and Procurement](https://www.phila.gov/departments/procurement-department/),” to reflect the change in contractor reporting obligations related to women and minorities. ([230435](https://phila.legistar.com/LegislationDetail.aspx?ID=6229661&GUID=0FE84888-4E53-4A38-9FBD-0923E88719E5&Options=ID%7CText%7C&Search=), Council Member Phillips)
+* Establishing Two-Hour Parking Regulations. ([230436](https://phila.legistar.com/LegislationDetail.aspx?ID=6229662&GUID=5104473D-388B-4DEF-9D53-4B6D3BCBD78E&Options=ID%7CText%7C&Search=), Council Member Jones & Council President Clarke)
+* Amending Section [The Philadelphia Code,](https://codelibrary.amlegal.com/codes/philadelphia/latest/philadelphia_pa/0-0-0-262986) entitled “[/NCA, Neighborhood Commercial Area Overlay District,](https://codelibrary.amlegal.com/codes/philadelphia/latest/philadelphia_pa/0-0-0-290364#:~:text=%2FNCA%2C%20Neighborhood%20Commercial%20Area%20Overlay%20districts%20are%20intended%20to%20preserve,help%20guide%20appropriate%20commercial%20development.)” by amending the East Falls Neighborhood Commercial Review Area. ([230437](https://phila.legistar.com/LegislationDetail.aspx?ID=6229663&GUID=F0392F66-B3D6-48E3-BB82-86B1900AE710&Options=ID%7CText%7C&Search=), Council Member Jones)
+* Authorizing the revision of lines and grades on a portion of City Plan Nos. 230 and 289 to create an opening. ([230438](https://phila.legistar.com/LegislationDetail.aspx?ID=6229664&GUID=45FF060B-CCFF-4E7E-88E0-668266418A4C&Options=ID%7CText%7C&Search=), Council Member Jones)
+* Adding a NO PARKING ANYTIME parking regulation. ([230439](https://phila.legistar.com/LegislationDetail.aspx?ID=6229665&GUID=D581B969-EE98-48C4-9727-490D469D0CCE&Options=ID%7CText%7C&Search=), Council Member Jones)
+* Amending [The Philadelphia Code,](https://codelibrary.amlegal.com/codes/philadelphia/latest/philadelphia_pa/0-0-0-262986) entitled “[SP-STA, Sports Stadium (Special Purpose) District](https://www.phila.gov/media/20220909084529/ZONING-QUICK-GUIDE_PCPC_9_9_22.pdf),” by expanding how many public signs are allowed. ([230440](https://phila.legistar.com/LegislationDetail.aspx?ID=6229666&GUID=73087396-7DF7-4E96-A9CD-DD630AAD27EE&Options=ID%7CText%7C&Search=), Council Member Johnson)
+* Establishing NO TRUCK OR TRAILER PARKING ANYTIME and Two-Hour Parking regulations. ([230441](https://phila.legistar.com/LegislationDetail.aspx?ID=6229667&GUID=9ED32525-3E68-414F-A7C7-B38BB983CC0F&Options=ID%7CText%7C&Search=), Council Member Johnson)
+* Amend the [Philadelphia Zoning Maps](https://www.5thsq.org/map_philadelphia_zoning_districts) to add Industrial Light. ([230442](https://phila.legistar.com/LegislationDetail.aspx?ID=6229670&GUID=425438FD-8B53-4CDF-AC8D-A459D2667B08&Options=ID%7CText%7C&Search=), Council Member Lazada)
+* Amending [The Philadelphia Code](https://codelibrary.amlegal.com/codes/philadelphia/latest/philadelphia_pa/0-0-0-262986), entitled “[Overlay Zoning Districts](https://permitphilly.com/2018/06/12/philadelphia-overlay-district/)'' by creating a new subsection entitled “Warrington Affordable Housing Overlay District.” ([230443](https://phila.legistar.com/LegislationDetail.aspx?ID=6229671&GUID=3DC169B4-5E29-479B-9C9F-8AB1014C2AB6&Options=ID%7CText%7C&Search=), Council Member Gauthier)
+* Authorizing a sidewalk café in the vicinity of 4333 Spruce Street, Philadelphia. ([230444](https://phila.legistar.com/LegislationDetail.aspx?ID=6229674&GUID=4ECDA802-0032-49B5-9755-1ACEBCF6890F&Options=ID%7CText%7C&Search=), Council Member Gauthier)
+* Authorizing [Brandywine Realty Trust](https://www.brandywinerealty.com/) to construct, own and maintain various right-of way encroachments. ([230445](https://phila.legistar.com/LegislationDetail.aspx?ID=6229675&GUID=740263BE-A390-4BAD-97AE-6FE6C555970B&Options=ID%7CText%7C&Search=), Council Member Gauthier)
+* To amend the [Philadelphia Zoning Maps](https://www.5thsq.org/map_philadelphia_zoning_districts) by changing the zoning designations to split the use of commercial areas. ([230446](https://phila.legistar.com/LegislationDetail.aspx?ID=6229676&GUID=64A5F4AE-BD1D-464C-8EAB-29884138497E&Options=ID%7CText%7C&Search=), Council Member Gauthier)
+* To amend the [Philadelphia Zoning Maps](https://www.5thsq.org/map_philadelphia_zoning_districts) by changing the zoning designations to reflect additional residential areas. ([230447](https://phila.legistar.com/LegislationDetail.aspx?ID=6229678&GUID=8E57607B-7496-4111-86D9-4F341D02FFFB&Options=ID%7CText%7C&Search=), Council Member Gauthier)
+* Amending [The Philadelphia Code](https://codelibrary.amlegal.com/codes/philadelphia/latest/philadelphia_pa/0-0-0-262986), entitled “[Overlay Zoning Districts](https://permitphilly.com/2018/06/12/philadelphia-overlay-district/),” to create [regulations for Medical Marijuana](https://www.pa.gov/guides/pennsylvania-medical-marijuana-program/). ([230448](https://phila.legistar.com/LegislationDetail.aspx?ID=6229680&GUID=2203AE4B-F7A6-4733-9113-1782EBDF680A&Options=ID%7CText%7C&Search=), Council Member O’Neill)
+* Authorizing the Director of Planning and Development to apply for [housing-related ](https://phila.legistar.com/LegislationDetail.aspx?ID=6229752&GUID=4EFD980C-4DBB-4092-A1D7-7B2F595DB511&Options=ID%7CText%7C&Search=)grants and programs to help the Philadelphia community. ([230449](https://phila.legistar.com/LegislationDetail.aspx?ID=6229681&GUID=696A458A-4A31-4772-A8BE-038B85B6736D&Options=ID%7CText%7C&Search=), Council Member Bass & Council President Clarke)
+* Authorizing the [City ](https://www.phila.gov/departments/city-treasurers-office/)Treasurer to enter into an [agreement](https://phila.legistar.com/LegislationDetail.aspx?ID=6229753&GUID=AAAD7E6D-D48A-462B-B07B-FAA8AEC6BB80&Options=ID%7CText%7C&Search=) with Citizens Bank National Association for the provision of payroll banking services. ([230450](https://phila.legistar.com/LegislationDetail.aspx?ID=6229682&GUID=E851FE7A-95CE-4DEB-9A03-17348A6ADA3E&Options=ID%7CText%7C&Search=), Council Member Bass & Council President Clarke)
+* Approving the Rebuild Project Statement for Fiscal Year [2024](https://www.phila.gov/2023-03-02-mayor-proposes-fiscal-year-2024-budget-and-five-year-plan/#:~:text=The%20proposed%20FY24%20operating%20budget,on%20increases%20for%20City%20workers.). ([230451](https://phila.legistar.com/LegislationDetail.aspx?ID=6229683&GUID=2976B7B3-8693-4FC4-87DA-91E81B773B94&Options=ID%7CText%7C&Search=), Council Member Bass & Council President Clarke)
+* Approving the Supplemental Service Agreement between the City and the Philadelphia Redevelopment Authority; relating to the financing of a home repair program. ([230452](https://phila.legistar.com/LegislationDetail.aspx?ID=6229684&GUID=EBE47175-203E-4767-B327-A639CC5DD0F9&Options=ID%7CText%7C&Search=), Council Member Bass & Council President Clarke)
+* Authorizing the City to enter into an [Intergovernmental Cooperation Agreement](https://www.picapa.org/). ([230453](https://phila.legistar.com/LegislationDetail.aspx?ID=6229685&GUID=A5C52827-6E7E-4784-A605-E9982E2ECF58&Options=ID%7CText%7C&Search=), Council Member Bass & Council President Clarke)
+* Amending [The Philadelphia Code,](https://codelibrary.amlegal.com/codes/philadelphia/latest/philadelphia_pa/0-0-0-262986) “[Right of Way Management](https://www.phila.gov/media/20201007170829/right-of-way-standards.pdf),” by revising requirements for obtaining access to and permits; and amending “Communication,” by deleting provisions relating to poles and overhead wires. ([230454](https://phila.legistar.com/LegislationDetail.aspx?ID=6229686&GUID=13424794-9F25-40C5-A865-A0B0D10ED2F7&Options=ID%7CText%7C&Search=), Council Member Bass & Council President Clarke)
+* Amending the [Philadelphia Zoning Maps](https://www.5thsq.org/map_philadelphia_zoning_districts), adding more residential space; and amending Title 14 of [The Philadelphia Code,](https://codelibrary.amlegal.com/codes/philadelphia/latest/philadelphia_pa/0-0-0-262986) entitled “Zoning and Planning,” to revise “/NCA, Neighborhood Commercial Area Overlay District” by creating more open spaces. ([230455](https://phila.legistar.com/LegislationDetail.aspx?ID=6229687&GUID=8F79A0B9-B974-48B9-A0E5-605369FB59B8&Options=ID%7CText%7C&Search=), Council Member Bass)
+
+Resolutions Introduced: 
+
+*Those marked with a star are privileged and were unanimously adopted in the same meeting.*
+
+* Honors:
+   * Honoring and congratulating the Champions of the Week for their commitment to public service. 
+      * Tomeka Jones-Waters, Richard W. Allsop, Linda B. Williams, Karen Ford-Woods, and Stacy Raleigh. ([230457](https://phila.legistar.com/LegislationDetail.aspx?ID=6229669&GUID=11AB0B9C-424F-434D-9303-E6AD30E81B49&Options=ID%7CText%7C&Search=230457)\*, Council Member Gilmore Richardson & Council Member Thomas)
+   * Honoring [Mural Arts Philadelphia](https://www.muralarts.org/) for the organization’s Porch Light program and Asian American and Pacific Islander mural series. ([230469](https://phila.legistar.com/LegislationDetail.aspx?ID=6229744&GUID=CAEE19D3-1045-4234-A3C9-178F3E56D4D3&Options=ID%7CText%7C&Search=230469)\*, Council Member Harrity)
+   * Congratulating Officer Mark Kenneth Moore on his retirement from the Philadelphia Police Department and recognizing him for his service. ([230471](https://phila.legistar.com/LegislationDetail.aspx?ID=6229746&GUID=3E568896-C7AA-4B0A-AC58-54E70EF1CC38&Options=ID%7CText%7C&Search=230471)\*, Council Member Gauthier)
+* Confirming the appointment of [Elinor Haider](https://www.pewtrusts.org/en/about/experts/elinor-haider) to the Board of the Philadelphia Energy Authority. ([230456](https://phila.legistar.com/LegislationDetail.aspx?ID=6229668&GUID=330EF308-2EB6-493F-AE2E-F9C4603A86F9&Options=ID%7CText%7C&Search=230456), Council Member Gilmore Richardson & Council President Clarke)
+* Calling for the creation of the [Community-Temple Safety Partnership Zone](https://safety.temple.edu/safety-initiatives-programs/safety-partnerships) and a Response Resource Task Force in hopes of safer neighborhoods. ([230458](https://phila.legistar.com/LegislationDetail.aspx?ID=6229672&GUID=680AD746-1D72-431B-B003-FDFE247ABB4F&Options=ID%7CText%7C&Search=230458), Council Member Jones)
+* Authorizing the Philadelphia Land Bank to dispose of multiple parcels located in the 5th Councilmanic District. ([230459](https://phila.legistar.com/LegislationDetail.aspx?ID=6229673&GUID=2785FE44-ED36-4A2B-B632-3C5E4DDE1DDC&Options=ID%7CText%7C&Search=230459)\*, Council Member Jones)
+* Thanking the School District of Philadelphia, the Department of Human Services, and the Department of Behavioral Health and Intellectual disAbility Services for taking part in a roundtable meeting with schools in the 4th Council District, creating better-prepared students and facilities in Philadelphia. ([230460](https://phila.legistar.com/LegislationDetail.aspx?ID=6229677&GUID=D9183D4E-AD66-48E6-AF9A-31DF18498DFE&Options=ID%7CText%7C&Search=230460)\*, Council Member Johnson) 
+* Approving the Rebuild Project Statement for Fiscal Year [2024](https://www.phila.gov/2023-03-02-mayor-proposes-fiscal-year-2024-budget-and-five-year-plan/#:~:text=The%20proposed%20FY24%20operating%20budget,on%20increases%20for%20City%20workers.). ([230461](https://phila.legistar.com/LegislationDetail.aspx?ID=6229679&GUID=0D534275-203A-4E27-9A6C-8AF9F60B31FD&Options=ID%7CText%7C&Search=230461)\*, Council Member  Brooks & Council President Clarke)
+* Declaring the Summer of 2023 the Summer of Hip Hop in Philadelphia. ([230462](https://phila.legistar.com/LegislationDetail.aspx?ID=6229737&GUID=B2255E96-4B07-48DD-B3B9-AA0DD7B244A3&Options=ID%7CText%7C&Search=230462)\*, Councilmember Lozada & Council Member Squilla)
+* Urging the Administration to improve the ease of doing business. ([230463](https://phila.legistar.com/LegislationDetail.aspx?ID=6229738&GUID=D6FE4643-64E6-4DE2-9EE7-49F7BA79007B&Options=ID%7CText%7C&Search=230463), Council Member Lozada & Council Member Squilla)
+* Recognizing and celebrating the 2023 Philippine Independence Week Celebration from June 3rd to June 17th. ([230464](https://phila.legistar.com/LegislationDetail.aspx?ID=6229739&GUID=42B6375A-156A-4CED-90E1-9613296A77EA&Options=ID%7CText%7C&Search=230464), Council Member Lozada)
+* Authorizing the Philadelphia Land Bank to dispose of land in the 1st Councilmanic District. ([230465](https://phila.legistar.com/LegislationDetail.aspx?ID=6229740&GUID=0DAB30D3-F8FF-49B6-B566-542A2AAEF9A7&Options=ID%7CText%7C&Search=230465), Council Member Lozada)
+* Authorizing the Commissioner of Public Property to execute and deliver deeds conveying fee simple title in the Seventh Councilmanic District. ([230466](https://phila.legistar.com/LegislationDetail.aspx?ID=6229741&GUID=6DA59E4C-ECB4-4885-AC4F-7BF964719996&Options=ID%7CText%7C&Search=230466)\*, Council Member Lozada)
+* Authorizing the Committee on Public Safety to hold hearings regarding the [escape of two inmates](https://www.cnn.com/2023/05/11/us/woman-charged-philadelphia-inmates-escape-manhunt/index.html). ([230467](https://phila.legistar.com/LegislationDetail.aspx?ID=6229742&GUID=C0A2B714-0472-4591-B970-6B139E3C7FD4&Options=ID%7CText%7C&Search=230467)\*, Council Member Vaughn)
+* Declaring June 5th to 11th, 2023 as Disability Pride Week in the City of Philadelphia ([230468](https://phila.legistar.com/LegislationDetail.aspx?ID=6229743&GUID=B643F0F7-8F73-421D-B6F9-A7B58397FFB3&Options=ID%7CText%7C&Search=230468)\*, Council Member Brooks)
+* Urging the Administration to improve access to good-paying jobs. ([230470](https://phila.legistar.com/LegislationDetail.aspx?ID=6229745&GUID=65B17BAB-3D27-4EF0-B5DB-4E3F7C8A441C&Options=ID%7CText%7C&Search=230470), Council Member Harrity)
+* Declaring June 2023 [LGBTQ+ Pride Month](https://www.phillygaypride.com/) in the City of Philadelphia. ([230472](https://phila.legistar.com/LegislationDetail.aspx?ID=6229747&GUID=EE34693C-576A-4C87-8095-2BFDE1CF9618&Options=ID%7CText%7C&Search=230472)\*, Council Member Gauthier)
+
+Second Reading and Final Passage: 
+
+* Calling on the Administration and School District of Philadelphia to address and expand [financial literacy education](https://www.phila.gov/programs/financial-empowerment-centers/#:~:text=Anyone%20who%20wants%20free%20financial,may%20be%20available%20upon%20request.) in the City of Philadelphia. Unanimously adopted. ([230420](https://phila.legistar.com/LegislationDetail.aspx?ID=6203816&GUID=D3DCE4EF-0194-4C62-AA4F-409292888394&Options=ID%7CText%7C&Search=230420), Council Member Phillips)
+* Authorizing the [Philadelphia Land Bank](https://www.phila.gov/departments/philadelphia-land-bank/) to execute and deliver to the Philadelphia Housing Authority a deed conveying a fee simple title on multiple addresses on 31st, 32nd, Diamond Street, and W. York Street. Unanimously amended. ([230423](https://phila.legistar.com/LegislationDetail.aspx?ID=6203818&GUID=952AB1BA-232B-4AD4-B1C0-769476779E98&Options=ID%7CText%7C&Search=230423), Council Member Jones)
+* Amending [The Philadelphia Code](https://codelibrary.amlegal.com/codes/philadelphia/latest/philadelphia_pa/0-0-0-262986), entitled “Commerce,” by adding a section on “Workforce Development Activity and Reporting,” in hopes of promoting workforce development activity. Unanimously passed. (220865, Council Member Gilmore Richardson & Council President Clarke)
+* Continuation of the [Roxborough Neighborhood Improvement District](https://roxboroughpa.com/about/business-improvement-district) beyond its termination. Unanimously passed. (220940, Council Member Jones)
+* Continuing a neighborhood improvement district, known as the [Northern Liberties Business Improvement District](https://www.explorenorthernliberties.org/). Unanimously passed. ([230080](https://phila.legistar.com/LegislationDetail.aspx?ID=6021466&GUID=863D6E1C-AE2E-40F3-8853-4C7EB5284FCB&Options=ID%7CText%7C&Search=230080), Council Member Squilla & Council President Clarke)
+* Amending [The Philadelphia Code](https://codelibrary.amlegal.com/codes/philadelphia/latest/philadelphia_pa/0-0-0-262986), “[Cashless Retail Prohibition](https://www.phila.gov/documents/regulations-on-cash-payments-in-retail-establishments/#:~:text=Under%20the%20City's%20cashless%20retail,1132%20of%20the%20Philadelphia%20Code.),” by providing an exemption for gym membership transactions. Unanimously passed. ([230152](https://phila.legistar.com/LegislationDetail.aspx?ID=6048734&GUID=BC3305C0-B457-4DB3-B2D4-6BF80FC7CCE6&Options=ID%7CText%7C&Search=230152), Council Member Squilla)
+
+2023 Philadelphia Mayoral Election
+
+* Go to [https://www.purplely.org/](https://www.purplely.org/) to get to know all the candidates in this year’s mayoral election.
+
+Resources:
+
+* To get more details about any bill or resolution, use [this link](https://phila.legistar.com/Legislation.aspx) to search by number or topic. 
+* To find information about who your Council Member is, use [this link](https://atlas.phila.gov/voting) to look up your address.
+* Use [this link ](https://phila.legistar.com/Calendar.aspx)to access the city council meeting agenda and meeting minutes.
+* Use [this link](https://docs.google.com/forms/d/e/1FAIpQLScNRmA31Loz25rSn55FCtVZ1KdX5Xk_YDD5qyYH1sfOy8fkVA/viewform) to get these newsletters sent to your inbox
+* Follow us on Instagram [@purplely.info](https://instagram.com/purplely.info?igshid=OGQ5ZDc2ODk2ZA==)
+
+If you have any questions you would like answered by the city council or any feedback on this newsletter, please email us at [info@purplely.org](mailto:info@purplely.org).
+--------------------------------------------------------------------------------
+

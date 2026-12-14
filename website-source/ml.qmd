@@ -1,0 +1,314 @@
+---
+title: "Machine Learning"
+subtitle: "Predictive Models and Classification"
+---
+
+## Overview
+
+This page presents machine learning models addressing 3 ML business questions through classification, regression, or clustering.
+
+## Political Clustering
+
+### Business Question 1:
+
+**Question:** How do political discussions in urban subreddits differ in sentiment, style, and content across cities?
+
+### Problem Formulation
+
+- **Task Type:** Unsupervised Clustering
+- **Target Variable:** Uncovering what distinct modes of political communication emerge in urban Reddit communities and how these patterns may vary across cities.
+- **Evaluation Approach:** Elbow method, qualitative cluster interpretation
+
+### Feature Engineering
+
+**Features Used:**
+
+- Text Embeddings (50 dimensions): TF-IDF features capturing word content and topic information
+- Sentiment Features (4 dimensions):
+  - Overall sentiment (compound, positive, negative, neutral scores via VADER)
+- Linguistic Style Features (7 dimensions):
+  - Caps ratio (emphasis/shouting)
+  - Exclamation count (emotional intensity)
+  - Question count (inquiry patterns)
+  - Certainty score (confident language)
+  - Hedge score (tentative language)
+  - Moral foundations (care/harm, authority/tradition)
+
+### Model Performance
+
+**Results:**
+
+- Optimal k: 8 clusters (determined via elbow method)
+- PCA Variance Explained: 58% in 2 components (PC1: 55.1%, PC2: 2.9%)
+
+![Fig 18. PCA Visualization by Cluster](plots/ml/pca_visualization.png)
+
+**Key Insights:**
+
+- The above PCA visualization explains 58% variance in 2D 
+- Shows high cluster overlap indicating cities don't naturally seperate by cluster
+- Reveals political conversations transcend geography across the United States
+- Upon further analysis into outliers, we find that the posts are much longer and list informative content (e.g., links, data, statistics) rather than emotional or stylistic language
+
+
+![Fig 19. PCA Visualization by Cluster](plots/ml/cluster_characteristics.png)
+
+**Key Insights:**
+
+- 8 distinct communication styles identified
+- Clear sentiment spectrum: Cluster 5 (negative/complaints) to Cluster 3 (positive/excited)
+- Stylistic differences: Cluster 3 uses almost 5 times as more exclaimations and 2 times more caps than others
+
+### Feature Importance
+
+![Fig 20. PCA Visualization by Cluster](plots/ml/pca_feature_importance.png)
+
+**Key Insights:**
+
+- PC1 (55% variance): Driven by TF-IDF features (word content). Because the top 10 features are all TF-IDF, this indicates that the main variation in political discussions across cities is based on the topics being discussed rather than sentiment or style.
+- PC2 (3% variance): Driven by style features (hedge_score, certainty_score). This sceondary variation reflects how people discuss topics, ranging from tentative to certain language.
+- Political clustering separates mainly by content, secondarily by communication style
+
+## Food Analysis
+
+### Business Question 2:
+
+**Question:** Can we predict which food-related posts will receive high engagement based on cuisine type, city, and content features?
+
+### Problem Formulation
+
+- **Task Type:** Supervised Learning
+- **Target Variable:** Score (Upvotes - Downvotes)
+- **Evaluation Approach:** RMSE, R^2, MAE
+
+### Feature Engineering
+
+**Features Used:**
+
+- Text Embeddings (1000 dimensions): TF-IDF features capturing word content and topic information
+- Post Features (5 dimensions):
+  - Post length
+  - Hour posted
+  - Day of week
+  - If post was on weekend
+  - If post had a question
+
+### Model Performance
+
+**Table 3. Model Results**
+
+|rmse              |r2               |mae              |train_size|test_size|
+|------------------|-----------------|-----------------|----------|---------|
+|29.011887641990654|0.106303862268178|8.506035699315943|555135    |139240   |
+
+![Fig 21. Food Score By City](plots/ml/avg_score_by_city.png)
+
+**Key Insights:**
+
+This graph shows the average score of all food posts in the city. All of the cities have positive scores on average, with Philly having the highest. Houston tends to have the lowest scores and New York and LA are pretty comparable.
+
+![Fig 22. Popular cuisines overall](plots/ml/top_cuisines_avg_score.png)
+
+![Fig 23. Popular cuisines by city](plots/ml/city_cuisine_comparison_panel.png)
+
+**Key Insights:**
+
+After categorizing the food posts into specific cuisines based on key word searches, their average scores were calculated by city and displayed on this bar chart. The top cuisines across the cities are drastically different.
+
+Cross-City Culinary Patterns:
+
+- French cuisine shows pretty high performance across Chicago (8.7), New York (7.0), and Philly (7.7), suggesting it's a reliably popular category in major metros
+- City-specific specialties are always very popular in their cities: Philly's specialty cuisine scores 10.3, while Chicago and Houston specialties also rank in their respective top tiers
+- Houston shows the smallest range in average score (3.9-7.1), meaning they engage at similar levels across cuisine types, while other cities display stronger preferences
+
+Regional Food Culture Distinctions:
+
+- Los Angeles leads in seafood (7.9) and breakfast (7.6), potentially reflecting its coastal location and brunch culture
+- Houston's top performer is Indian cuisine (7.1)
+- New York and Philly both favor Mediterranean highly (7.7 and 7.3), pointing to established Mediterranean dining traditions in the Northeast
+
+Low-Performing Categories:
+
+- Asian cuisine consistently performs poorly relative to other categories across Chicago (6.7), New York (6.2), and Houston (3.78), which is surprising given the prominence of Asian food cultures in these cities
+
+![Fig 24. Post scores by city](plots/ml/score_heatmap_city_cuisine.png)
+
+**Key Insights:**
+
+This heatmap displays the average scores as predicted by the random forest model created for this section. It seems to capture some of the city's favorites pretty well.
+
+- Philly's specialty food (cheesesteak, hoagies) have the highest predicted score (10.27) by a significant margin, indicating stronger community engagement with locally-relevant food discussions
+
+- Houston shows consistently low scores across nearly all cuisine types (3.17-7.09 range), with the entire second column appearing red/orange. This suggests a different community engagement pattern with people from Houston when it comes to their food
+
+- American and bakery content perform well across most cities (7.13-8.47 range)
+
+- French cuisine in Chicago (8.68) represents the strongest non-specialty performance, aligning with Chicago's reputation for fine dining
+
+- Mexican food in Houston (4.31) scores surprisingly low despite Houston's proximity to Mexico and large Hispanic population
+
+- Italian cuisine in Houston (3.94) also underperforms, contrasting with its moderate success in other cities
+
+### Feature Importance
+
+![Fig 25. Feature Importance (tfidif)](plots/ml/top_feature_importance.png)
+
+![Fig 26. Feature Importance (non-tfidif)](plots/ml/non_tfidf_features.png)
+
+**Key Insights:**
+
+These are the feature importances from the random forest model. The top features are all tf-idf features, meaning that the words used in the posts themselves were the most important when it came to predicting the score.
+
+We filtered out these tf-idf features to see what other important features there were. The top after the text is the city, meaning that there is significant enough variance between the different cities for it to be a differentiator in the random forest.
+
+### Prediction Error
+![Fig 27. Prediction Error Analysis](plots/ml/prediction_error_analysis.png)
+
+**Key Insights:**
+
+Model Performance Overview:
+- The left panel shows a heavily concentrated error distribution centered near zero, indicating the Random Forest model generally does well weith the dataset
+
+- The sharp peak around zero error suggests the model successfully captures the central tendency of post scores, though the long tail indicates that when there are mispredictions, they are very large, likely bringing the accuracy metrics down significantly
+
+- Houston specialty shows the smallest absolute error and closest distribution, meaning the model predicts this category most accurately
+
+- Philly specialty has the most overprediction with the widest error distribution, suggesting high variability in what makes Philly-specific content successful that the model struggles to capture
+
+- Breakfast also shows overprediction with big error variance
+
+- Most mainstream cuisines (Italian, Asian, Latin, French, American) cluster tightly around zero error with similar distributions, suggesting the model handles common cuisine types equally well
+
+- Mexican and Mediterranean show slightly wider error distributions despite near-zero bias, indicating more unpredictable engagement patterns within these categories
+
+- The model shows slight underprediction (negative bias) for seafood and los_angeles_specialty, meaning these posts tend to perform better than the model expects 
+
+## Text Generation
+
+### Business Question 3: 
+
+**Question:** Can we create an average posting for city using a character-based LSTM?
+
+### Problem Formulation
+
+- **Task Type:** Generation
+- **Target Variable**: Minimized Loss, Readability
+- **Evaluation Metric:** Train vs Validation Loss, Perplexity
+
+### Technical Approach
+
+- Normalize the reddit data (remove punctuations, special characters, convert to lowercase, remove whitespace)
+- Filter the subreddits and group by each city
+- For each city:
+  - Define the training, validation, and test splits of the data using DataLoader
+  - Define the **LSTM model**
+  - Write a training loop that uses the RNN model
+  - Write an evaluation function to hyperparamter tune the model
+  - Write a text generation function using the trained and tuned RNN model
+  - Prompt the model to **write an average posting**
+
+<br>
+
+- The features of this model were all the unique individual characters from the subset of postings
+  - The **character level vocabularly** was built
+  - Unique characters were extracted (69)
+  - Each character was mapped to an index number
+  - The full text was encoded with the index mapping
+
+<br>
+
+- Thus the encoded text was used to train the LSTM to **predict the next character**
+  - The input was a particular sequence of characters, while the target was the same sequence plus the next character (windowed)
+
+### Model Performance
+
+![Fig 28. Training vs Validation Loss](./plots/ml/train_val_loss.png)
+
+![Fig 29. Model Perplexity](./plots/ml/val_perplexity.png)
+
+The above figures shows the model performance during training specifically for the Philly LSTM model. What we see is that the model is slightly overfitting the data
+and not learning a general structure. This is generally not what we want to see from a model, however, in this particular case, the model is meant to
+specifically mimic a Reddit posting and specifically one from Philadelphia subreddits. Thus, the model should learn very specific aspects of these training posts.
+In addition, this likely indicates, that more training data is needed, which would be possible with GPU usage. The perplexity is also quite high for an LSTM model. These facts
+taken together mean the model is memorizing local patterns from the data and then rearranging posts surronding them. This is not a perfect model, however, this behavior, 
+does work in this scenario because it is spitting back out very localized topics and creating text blurbs that would actually be seen in a specific subreddit for each city.
+The model is not perfect and could be improved greatly more of the reddit data, however, it performs reasonably well in this task.
+
+### Generated Text
+
+::: {.callout-note}
+### New York
+- i tried scanning my **ballpark app ticket** and no credit towards payment occurred when checking out at the concession kiosk​
+- my pick would be freddie freeman replacing **carlos rodon**.​
+- the groom to be is a pats fan (fuckin loser)
+:::
+
+::: {.callout-tip}
+### Chicago
+- looking for genuine feedback on buying in the st. bernard pocket neighborhood in **englewood​**
+- i'm primarily nervous about the ability to sign a lease without proof ofincome, i do have cosigners but can't speak for my roommates. i have rises or
+reserved a parking space at **o'hare** from this
+:::
+
+::: {.callout-caution}
+### Philly 
+- looking for a roommate for a bed/2bath apartment in **chinatown a few blocks from reading terminal**.​
+- there is so much skill and talent within philadelphia, the birthplace of **graffiti**
+:::
+
+::: {.callout-important}
+### Los Angeles  
+- but i'm wondering if **lax might be more strict** with issuing these passes? she is in her 80's and can walk ok, but we usually arrange wheelchair​
+- any advice on how you got into **usc​**
+- ive been a ballerina/contemporary **dancer**, got my degree in dance and got gigs for burlesque
+:::
+
+::: {.callout-note style="border-left-color:#c299d6"}
+### Houston
+- in houston but having trouble finding something awesome that is open **post-beryl** taking a dump on your city. i had planned to eat at **chopnblock** but they look out of
+commission. does anyone knows whats going on there/eta on being back? ps. **im from new orleans, so no cajun/creole**, please. otherwise, good food is
+:::
+
+### Key Insights:
+
+Limitiations aside, the short snippets of the posts are quite **city specific** and reveal an interesting diversity of conversations across the subreddits.
+What we mainly see is that the model was able to learn interesting aspects about each city, we see specific neighborhoods, landmarks, airports, restaurants, sports references, etc. 
+
+- For **Chicago** we see O’hare airport and the Englewood neighborhood​.\
+- For **Houston**, Hurricane Beryl, which hit Texas in 2024, is mentioned​.\
+- For **LA** we see LAX, USC, and mention of the arts​.\
+- For **NYC**, there is lots of baseball and Yankees talk and even some vulgarity directed at Patriots fans.\
+- For **Philly**, Chinatown and the Reading Terminal​ are mentioned, which is particularly interesting that the model understood there geographic connection.\
+
+Overall, we are seeing that there is **diversity in postings across the cities, and it is reflected in the ML created posts**.​
+
+### Limitations:
+
+The main limitation was computing power. For an LSTM of any generative model to train on around 2 million characters, would need the power of a GPU. However, for this project, the CPU was used and some limitations were places on the model. 
+
+For one, the hyperparameter training was limited to random search and only a few options for the configuration. In addition, the model with the optimal configuration was **only trained on 100,000 characters**, which is unfortunately only a small fraction of the total data size. The model was reaching acceptable levels of loss and perplexity to be able to perform relatively well, however, it is apparent that with more computing power the model could be trained on a large portion of the data and generate maximized results.
+
+We believe that limiting the training size led to some of the generated postings having mispellings and being unable to create a large cohesive body of text, instead it produced **short snippets of coherent text** and then jumped to a new, unrelated topic. 
+For example, one of the posts got stuck in guessing numbers for characters because it attempted to generate a youtube link:\
+
+"(00:00:19)](https://bdata-producedclips.mlb.com/5acad5d6-0d09-4c4f-88ff-a890cdb301a2.mp4)| ||1|2|3|4|5|6|7|8|9||r|h|e|lob| |:--|:--|:--|:--|:--"
+
+## Summary
+
+### Answers to ML Business Questions
+
+1. **How do political discussions in urban subreddits differ in sentiment, style, and content across cities?**: Our analysis uncovered eight distinct political communication modes in urban subreddits, spanning from enthusiastic mobilization (Cluster 3: high positive sentiment + exclamations) to critical complaints (Cluster 5: high negative sentiment). The absence of geographic clustering suggests political discourse follows national rather than local narratives. 
+2. **Can we predict which food-related posts will receive high engagement based on cuisine type, city, and content features?**: While the model is not very strong in R^2, it performs well on the typical food related posts with scores in normal ranges and gives insight into the vastly different engagement cities have with different cuisine types (and how much of a preference they have for their own specialty foods)
+3. **Can we create an average posting for each city using a character-based LSTM?**: While the model still faces some limitiations, namely in computing power, it was able to produce short snippets of coherent text that could reasonably be found within a Subreddit and are city specific. The model was able to identify common references and landmarks within each city and generate text surronding these references that mimick an average posting.
+
+### Business Implications
+
+- Reddit posts and overall political advertising can be better targeted to susceptible individuals based on their political clustering and the rhetoric and sentiment they tend to utilize on Reddit.
+- Optimize restaurant advertising by posting specifically about foods that are a city speciality to generate high engagement and draw interested customers on Reddit.
+- The LSTM could be leveraged to maximize post engagement by creating template postings and identify important language and references that garner acceptance within a city subreddit.
+
+---
+
+::: {.callout-tip}
+All ML code is in `code/ml/` directory. Models saved in `code/ml/models/`.
+:::

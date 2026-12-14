@@ -1,0 +1,35 @@
+CLUSTER 4 - REPRESENTATIVE AND OUTLIER POSTS
+================================================================================
+
+🎯 MOST REPRESENTATIVE (CENTER) POST:
+ID: kac824o
+City: los angeles
+Position: PC1=8.4, PC2=-0.3
+Distance from center: 0.1
+Sentiment: -0.661
+
+TEXT:
+--------------------------------------------------------------------------------
+Jealousy combined with a healthy dose of Fox News brainwashing.  Most of these people have never been more than 50 miles from the spot where they were born, and certainly have never been to LA.  They only know of LA what Fox News tells them.  And since Fox News tells them its a bastion of liberalism, that liberalism is bad, and they exaggerate everything that's "wrong" with places like LA (and other 'liberal' cities like Boston, New York, San Francisco, Chicago) while ignoring everything that's wrong with rural and small town areas where all these folks live, it makes their little dumpy corner of the world seem like paradise compared to LA - or at least in the mental gymnastics/wishful thinking part of their brain.  Deep down they know the backwater they live in sucks ass even worse.  Its especially true staring around this time of year until the start of spring, while we're enjoying 70 degree weather and the tears these folks are crying freeze the moment they're shed because its 20 degrees in the conservative dog-bottom'villes that they think are paradise.  And its certainly beyond their capacity to comprehend that the reason LA is so expensive and why everything where they live is so cheap goes straight back to the supply and demand free market crap that they try to shove down our throats all the time - everyone wants to live here so prices are high and no one wants to live in those places so prices are low.
+--------------------------------------------------------------------------------
+
+
+⚠️  OUTLIER POST:
+ID: krge1y3
+City: new york
+Position: PC1=9.3, PC2=10.3
+Distance from center: 10.7
+Sentiment: -0.468
+
+TEXT:
+--------------------------------------------------------------------------------
+Here's a sneak peek of /r/FoxBrain using the [top posts](https://np.reddit.com/r/FoxBrain/top/?sort=top&t=year) of the year!
+
+\#1: [My family's business is failing and it's partially due to their obsession with Fox News and Trump.](https://np.reddit.com/r/FoxBrain/comments/13bwncb/my_familys_business_is_failing_and_its_partially/)  
+\#2: [My aunt had a mental breakdown after I showed her the comments from a post i wrote about her on here](https://np.reddit.com/r/FoxBrain/comments/17jpng2/my_aunt_had_a_mental_breakdown_after_i_showed_her/)  
+\#3: [Gen X republican aunt thinks everyone in her age group have always been republicans and all grew up just like how she did](https://np.reddit.com/r/FoxBrain/comments/17ia0jw/gen_x_republican_aunt_thinks_everyone_in_her_age/)
+
+----
+^^I'm ^^a ^^bot, ^^beep ^^boop ^^| ^^Downvote ^^to ^^remove ^^| ^^[Contact](https://www.reddit.com/message/compose/?to=sneakpeekbot) ^^| ^^[Info](https://np.reddit.com/r/sneakpeekbot/) ^^| ^^[Opt-out](https://np.reddit.com/r/sneakpeekbot/comments/o8wk1r/blacklist_ix/) ^^| ^^[GitHub](https://github.com/ghnr/sneakpeekbot)
+--------------------------------------------------------------------------------
+

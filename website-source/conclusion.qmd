@@ -1,0 +1,166 @@
+---
+title: "Conclusion and Recommendations"
+subtitle: "Final Analysis and Business Impact"
+---
+
+## Executive Summary
+
+This project analyzed 16.4 million Reddit posts (15.8M comments + 590K submissions) from city-focused subreddits across Chicago, Houston, Los Angeles, New York, and Philadelphia to uncover how urban communities express local identity online. Using Apache Spark on AWS, we discovered that each city has a unique digital footprint defined by geographic references, institutional terminology, sentiment patterns, and communication styles. Key findings include: LA leads in active users per capita while NY has the lowest; sports and transportation generate the highest engagement; Houston shows the most positive sentiment while NY is most neutral; and political discourse clusters by communication style rather than geography.
+
+## Answers to All 10 Business Questions
+
+### EDA Questions
+
+1. **How popular is a particular subreddit in terms of unique users?**: When normalized by population, Los Angeles subreddits attract the most unique users, whereas New York has the lowest per-capita participation. Activity patterns vary: LA shows event-driven spikes, New York maintains steady baseline engagement, and Houston experienced a major surge in late July 2024 coinciding with Hurricane Beryl.
+
+2. **What time of day do people post the most?**: Peak posting occurs during daytime hours (10AM-5PM local time), with the highest activity at 11AM. Wednesday sees the most posts, while weekend activity drops. These temporal patterns are consistent across all five cities.
+
+3. **Which kind of posts get the most engagement?**: Sports content—covering both local and professional teams—receives the highest scores citywide. Transportation discussions rank third in engagement, highlighting urban residents' focus on transit challenges.
+
+### NLP Questions
+
+4. **Which city uses the most vulgar language?**: When normalized by population, Los Angeles shows the highest overall vulgarity, though New York posts contain the most curse words per individual post. Houston has the lowest total cursing but a relatively high rate per post. Vulgarity types also vary: Houston leans toward sexual language while Philadelphia favors insulting terms.
+
+5. **Which words indicate the distinct dialect for each city?**: Cities exhibit distinctive vocabulary patterns. Geographic references and city-specific institutions serve as the primary markers of local identity. TF-IDF scoring validates that these terms appear frequently within their home city but rarely elsewhere, demonstrating strong geographic community bonds.
+
+6. **How does sentiment change for posts regarding sports based on NBA team performance?**: Sentiment varies by city: Houston shows the highest positivity levels (0.5-0.6), while New York stays most neutral (0.15-0.2). Team performance impacts differ: LA sentiment rose during the offseason but declined during play, New York remained stable regardless of Knicks results, and Philadelphia stayed neutral-to-negative even with solid team performance.
+
+7. **What are the most talked about topics in each city?**: Housing and relocation discussions lead in Chicago, Houston, and Los Angeles. New York focuses most on team performance. Philadelphia's top category is removed posts suggesting active moderation, followed by recommendations. Despite these differences, all cities share the same top 5 topics among the 15 identified.
+
+### ML Questions
+
+8. **How do political discussions in urban subreddits differ in sentiment, style, and content across cities?**: Our clustering revealed 8 distinct political communication styles, from enthusiastic mobilization (high positive sentiment with exclamations) to critical complaints (highly negative). Notably, these patterns don't cluster by geography—political conversations align with national rather than local narratives. Word content (TF-IDF) explains 55% of variation, while stylistic features account for just 3%.
+
+9. **Can we predict which food-related posts will receive high engagement?**: Our regression model achieved an R² of 0.11, indicating that food post engagement is difficult to predict from content features alone. However, we found that Philadelphia has the highest average food post scores, while Houston tends to have the lowest. New York and LA are comparable, and cuisine preferences vary significantly by city.
+
+10. **Can we generate city-typical Reddit posts using a character-based LSTM?**: Yes, the LSTM successfully captured city-specific language patterns. Generated posts included local references like `englewood` and `o'hare` for Chicago, `post-beryl` for Houston, `lax` and `usc` for LA, `ballpark app ticket` for NY, and `reading terminal` for Philly, demonstrating that the model learned each city's unique linguistics.
+
+## Major Findings
+
+### Key Insight 1: Reddit as a Local Pulse
+
+City subreddits serve as real-time indicators of community activity—whether responding to crises like hurricanes or rallying around local sports teams. The platform captures both everyday conversations and extraordinary moments in urban life.
+
+**Business Impact:** Monitor subreddits for emerging local trends, crisis situations, and community sentiment shifts.
+
+### Key Insight 2: Digital Identity is Hyperlocal
+
+Online communities develop their own vocabulary rooted in physical geography. References to specific streets, transit systems, and local businesses create an authentic local voice that outsiders cannot easily replicate.
+
+**Business Impact:** Authentic engagement requires understanding and using neighborhood-level terminology, not just city-level references.
+
+### Key Insight 3: National vs Local Narratives
+
+While local identity is strong in everyday discussions, political conversations follow national patterns regardless of city. The way people argue matters more than where they live.
+
+**Business Impact:** Political and civic engagement strategies should focus on communication style rather than geographic targeting.
+
+## Addressing the High-Level Problem
+
+**Original Problem Statement:**
+
+How do urban communities across America express their local identity, engage with content, and communicate on social media? By analyzing city-focused subreddits, we uncover the digital footprints that reveal city-level diversity in language, sentiment, and community engagement.
+
+**How Our Analysis Addresses It:**
+
+Our analysis of 16.4 million Reddit posts across five major US cities directly addresses this question through three analytical lenses. First, our EDA revealed that cities have distinct engagement patterns—from event-driven activity spikes in LA to steady baselines in New York—and that sports and transportation content drives the highest engagement. Second, our NLP analysis uncovered how cities express local identity through unique vocabulary (neighborhood names, local institutions), sentiment patterns (Houston's positivity vs. New York's neutrality), and topic preferences (housing in most cities, sports in NY). Third, our ML models demonstrated that political discourse transcends geography while city-specific language can be learned and replicated. Together, these findings show that urban communities do express distinct digital identities online, but in nuanced ways: geographic identity appears strongest in everyday discussions (dialect, topics, engagement), while political conversations follow national patterns. The 10 business questions collectively reveal that Reddit serves as both a local town square and a window into broader social patterns.
+
+## Business Recommendations
+
+### Recommendation 1: Optimize Posting Strategy for Maximum Engagement 
+
+**Based on:** Posting time analysis (peak 10AM-5PM, Wednesday busiest), subreddit popularity patterns (LA most active per capita, event-driven spikes), and engagement analysis (sports and transportation posts score highest)
+
+**Action:** Schedule posts during weekday work hours (especially mid-week), create sports and transit-related content to drive engagement, and monitor for event-driven activity spikes (like Houston during Hurricane Beryl) to engage communities during critical moments
+
+**Expected Impact:** Higher engagement rates, better timing for community announcements, and ability to respond quickly during local events or crises
+
+### Recommendation 2: Tailor Communication by City Culture 
+
+**Based on:** City dialect analysis (geographic references and institutional terms as identity markers), vulgarity patterns (LA highest overall, NY highest per post, regional differences in type), sentiment analysis (Houston most positive, NY most neutral), and topic modeling (Housing/relocation leads in most cities, sports in NY)
+
+**Action:** Use city-specific terminology in outreach, adjust tone based on city culture (more positive in Houston, neutral in NY), tailor content to dominant topics per city (housing in LA/Chicago/Houston, sports in NY), and be mindful of moderation levels (heavy in Philadelphia)
+
+**Expected Impact:** More authentic community connection, culturally appropriate messaging, and content that resonates with each city's unique online personality
+
+### Recommendation 3: Target Communication Styles Over Geography 
+
+**Based on:** Political clustering revealing 8 communication styles that cross city boundaries, PCA indicating word content (TF-IDF) explains 55% of variation while linguistic style (hedge/certainty scores) explains secondary variation, and text generation capturing city-specific geographic references in typical posts
+
+**Action:** When engaging in political or civic discussions, segment audiences by communication style (enthusiastic vs. critical, certain vs. tentative) rather than geographic location. Use generated text patterns to understand what "typical" posts look like for each city
+
+**Expected Impact:** More effective engagement by matching communication style to audience preferences rather than assuming city-based political identities
+
+## Limitations and Future Work
+
+### Limitations
+
+- **Removed and Deleted Posts**: A significant portion of posts were removed by moderators or deleted by users, which may skew our analysis. Philadelphia in particular showed heavy moderation, making it difficult to capture the full range of discussions.
+- **Subreddit Selection Bias**: We only analyzed the most popular subreddits for each city, which may not represent the full diversity of each city's Reddit community. Smaller, niche subreddits could reveal different patterns.
+- **Limited City Sample**: We focused on only 5 major US cities (Chicago, Houston, Los Angeles, New York, Philadelphia). Results may not generalize to smaller cities, rural areas, or cities in other regions.
+- **Text-Based Dialect Limitations**: People do not type the way they speak, so traditional dialect markers were not captured. Instead, we found unique terminology and abbreviations rather than phonetic dialect representations.
+- **Computing Power**: The LSTM text generative model was hampered by training times due to the lack of GPU availability. The model could be greatly improved with a larger training text and GPU access. 
+
+### Future Work
+
+- **Expand City Coverage**: Include more cities across different regions and sizes to test whether patterns hold for smaller or mid-sized cities.
+- **Temporal Deep Dive**: Analyze how city-specific language and topics evolve over longer time periods or in response to major events.
+- **Cross-Platform Comparison**: Compare Reddit findings with other social media platforms to see if city-specific patterns are consistent across platforms.
+
+## Technical Achievements
+
+### Big Data Processing
+
+- Processed 16.4 million rows of Reddit data (15.8M comments + 590K submissions)
+- Utilized Apache Spark cluster on AWS EC2 for distributed computing
+- Stored and managed 7.6 GB of data using Amazon S3
+
+### Analytical Breadth
+
+- **EDA:** Time series analysis, per-capita normalization, temporal heatmaps, weekly activity distributions, topic categorization using regex matching
+- **NLP:** TF-IDF for dialect analysis, VADER sentiment analysis, vulgarity detection and categorization, LDA topic modeling (15 topics discovered)
+- **ML:** K-means clustering (8 clusters) with PCA visualization, Random Forest regression for food engagement prediction (R²=0.11), LSTM text generation for city-specific posts
+
+## Lessons Learned
+
+### Technical Lessons
+
+- **Spark/Big Data Processing:** Processing 16M+ Reddit posts required careful memory management and partitioning strategies. Caching intermediate DataFrames and using efficient aggregations significantly improved performance on the EC2 cluster.
+- **NLP at Scale:** Traditional NLP approaches needed adaptation for big data. TF-IDF calculations and sentiment analysis had to be distributed across the cluster, and filtering overlapping words across cities required multi-step Spark transformations.
+- **ML Pipeline:** Feature engineering was critical as combining TF-IDF text features with linguistic style metrics (caps ratio, exclamation counts, hedge scores) provided richer clustering results than text alone. PCA helped visualize high-dimensional data but captured only 58% variance in 2D.
+
+### Domain Lessons
+
+- **Reddit Communities:** City subreddits function as digital town squares where local identity is expressed through shared experiences and geographic references. Moderation practices vary significantly and shape what content is visible.
+- **Social Media Analysis:** Written online dialect differs from spoken dialect—instead of phonetic markers, we see unique terminology, abbreviations, and local references as identity signals.
+- **Urban Digital Identity:** Cities have measurable online personalities that ML models can learn and replicate, opening possibilities for automated content generation and community analysis.
+
+## Final Thoughts
+
+This project set out to uncover language and communication diversity across major US cities. We wanted to leverage Reddit data to see if we could uncover whether geographic
+location could change the way people interact with the internet and engage in online conversations. Would New Yorkers use vernacular and vulgarity? Would Houstonians discuss Texas-specific topics?
+Would Chicagoans have nightowl reddit users? Would Philadelphians be negative? Would Los Angelenos have star Reddit users who post more than anyone else? Or would the common elements of people come across 
+in the subreddits? That even living 2,000 miles apart, we still think about similar things, worry about similar political issues, and eat similar foods?
+
+What we found was that some things are, in fact, part of the universal experience. For the most part, we all sleep during the night and post during the day, we constantly worry about traffic
+and what to eat for dinner, we get caught up in how our favorite sports team is performing, we talk to our friends (internet ones included) in slang, and 
+we even all get frustrated sometimes and let our negativity and inappropriate language loose.
+
+However, we are still unique at heart, and just like people, the cities we live in can reflect this individuality. LA has the most people spending time on Reddit, engages the most
+with foods, and tends to be the most willing to drop vulgarity, New York tends to be negative, Philly enjoys employing insult-based language, Houston vocabulary tends to include a lot of sexual innuendo,
+and Chicago is constantly discussing housing prospects, while remaining positive.
+
+At the end of the day, these quirks, along with the physical locations, institutions, and infrastructure, and the thousands of people that live there make up a cities' identity.
+With this research, we are merely glimpsing these indentities in their online form.
+
+These glimpses, yes, can lead to navigating and optimizing Reddit use for virality, but they can also be seen for broader implications like understanding urban studies and sociolinguistics.
+In the end, digital communities truly mirror real world cultural similarities and differences especially in language, topics of conversations, and vernacular.
+
+---
+
+## Acknowledgments
+
+- **Team Members:** Satomi Ito, Marie Vaughan, Samyu Vakkalanka, Lizzie Healy
+- **Course:** DSAN 6000 Big Data Analytics
+- **Tools:** Apache Spark, PySpark, Quarto
+- **Data Source:** Reddit via Pushshift archives

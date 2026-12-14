@@ -1,0 +1,39 @@
+cluster,city,count
+0,chicago,3173
+0,houston,2157
+0,los angeles,2118
+0,new york,5542
+0,philly,1440
+1,chicago,6
+1,houston,4
+1,los angeles,11
+1,new york,30
+1,philly,2
+2,chicago,133
+2,houston,98
+2,los angeles,119
+2,new york,294
+2,philly,45
+3,houston,1
+3,new york,3
+3,philly,2
+4,chicago,678
+4,houston,308
+4,los angeles,338
+4,new york,879
+4,philly,201
+5,chicago,1854
+5,houston,1212
+5,los angeles,1136
+5,new york,3548
+5,philly,855
+6,chicago,39
+6,houston,21
+6,los angeles,46
+6,new york,104
+6,philly,12
+7,chicago,1795
+7,houston,990
+7,los angeles,1038
+7,new york,2701
+7,philly,674

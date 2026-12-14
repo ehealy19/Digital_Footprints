@@ -1,0 +1,67 @@
+CLUSTER 2 - REPRESENTATIVE AND OUTLIER POSTS
+================================================================================
+
+🎯 MOST REPRESENTATIVE (CENTER) POST:
+ID: kgwcmon
+City: philly
+Position: PC1=20.9, PC2=-1.3
+Distance from center: 0.2
+Sentiment: -0.996
+
+TEXT:
+--------------------------------------------------------------------------------
+I only know the what Newsmax tells me.
+
+“To the average American the term "woke" is a strange word. Like many new words in the language, definitions are not always precise and understood. Wokeness has been defined, "as the need to search for more knowledge, understanding and truth in order to challenge injustice." It is also said to be from the African-American vernacular English meaning "social awareness' or "self- aware." "Woke" — alert to injustice in society, as to particularly racism, is a succinct definition.
+
+Another definition or description of "woke' or "wokeness" is the separation of the white elitists (whomever they may be) from the white masses (the peasants, whomever they may be), while other races are ignored or patronized.
+
+"Wokeness" has taken on an almost religious scheme and fervor. In this scheme or fervor, the woke persons embrace those they consider their inferiors to do the dirty work of street encounters, statue painting, statue toppling and other vandalism. This also has a distinct negative meaning for non-whites. Most whites lack "wokeness" and therefore, are racists.
+
+Regardless, the term, "woke" or "wokeness" has become part of the news media and social justice lexicon. But, like such words, its meaning is in the eye of the beholder. Thus, the meaning of "woke" or "wokeness" has become lost with indiscriminate usage — with each user's own definition and application.
+
+U.S. House Speaker Nancy Pelosi, D-Calif.,appears to have assumed the role of President-in-waiting. She has become the voice of the Democrat Party. Radicals say she is not woke, but a wannabe. Senate Minority Leader Chuck Schumer, D-New York, has been relegated to an also-ran — not woke. The Democrats' presumptive presidential nominee Joe Biden, D-Delaware, seeks refuge in his basement to limit his diminishing mental capacity. He is not "woke." All three are being belittled by a new wave of anarchists and nihilists.
+
+Meanwhile, America boils over with the scourge of the caronavirus, Black Lives Matter accusations, financial fluctuation, rise in urban crime and indiscriminate allegations of racism or lack of "wokeness" to present and past presidents, movie stars, religious and domestic and foreign authors. President George Washington has been branded a racist and his statues defaced. President Abraham Lincoln's various statues nationwide have been toppled, marred, and/or destroyed. His efforts to end slavery have been distorted, defamed, negatively fabricated. In the District of Columbia, the Lincoln Memorial was defaced, and demonstrators vow to destroy it. The fact that as president, Lincoln presided over the Civil War which was meant to end slavery and free the African-descended slaves, is of no matter to the rioters and anarchists.”
+--------------------------------------------------------------------------------
+
+
+⚠️  OUTLIER POST:
+ID: 14g6cu2
+City: new york
+Position: PC1=29.3, PC2=12.1
+Distance from center: 15.7
+Sentiment: 0.830
+
+TEXT:
+--------------------------------------------------------------------------------
+ Yes I know everyone is busy and this adds another thing to go do in  person and nobody is looking to make sure you do it so it's just easy to  be lazy, but always keep in mind, these races are decided by who turns out and the number of people that turn out to vote in off years, especially in primaries is insanely low. **Your decision carries tons of weight** of you choose to exercise it.  
+
+
+Early voting is open NOW and election day is officially Tuesday. You can [find your location here](https://findmypollsite.vote.nyc/). If you've voted in the past you're almost certainly still registered.   
+
+
+u/scooterflaneuse  has been writing up some opinions on candidates who overlap with or are  terrible for our issues. If anyone else wants to write opinions for  candidates, (you don't have to recommended the same people or anything) you can  submit a post with examples and links of why you think a particular  candidate is good for us and I'll link to your post as well. The point  is for this to be a community resource to help others decide and do  research before going to the polls. For bigger races we can do sub wide  polling to determine community endorsements, [like we did last time with  the governor's race.](https://www.reddit.com/r/MicromobilityNYC/comments/ycl0e1/micromobilitynyc_community_endorsement_ny_governor/)  
+
+
+Community recommendations (research and write your own to get added here):  
+
+
+&#x200B;
+
+|*District location*|*Candidate*|*Recommender*|*Link*|
+|:-|:-|:-|:-|
+|Lower East Side, East Village|  Carlina Rivera|u/scooterflaneuse|[Rivera](https://www.reddit.com/r/MicromobilityNYC/comments/148mfrt/city_council_primaries_are_two_weeks_away_june_27/)|
+|Harlem|  Yusuf Salaam|u/scooterflaneuse|[Salaam](https://www.reddit.com/r/MicromobilityNYC/comments/148mfrt/city_council_primaries_are_two_weeks_away_june_27/)|
+|Inwood, Washington Heights|  Carmen de la Rosa|u/scooterflaneuse|[de la Rosa](https://www.reddit.com/r/MicromobilityNYC/comments/14acjqn/june_27th_primaries_carmen_de_la_rosa_for/)|
+|Williamsbridge, Co-op City, Eastchester|  Kevin Riley |u/scooterflaneuse|[Riley](https://www.reddit.com/r/MicromobilityNYC/comments/14acjqn/june_27th_primaries_carmen_de_la_rosa_for/)|
+|Astoria, Jackson Heights, Woodside|  Tiffany Caban|u/scooterflaneuse|[Caban](https://www.reddit.com/r/MicromobilityNYC/comments/14cno4x/june_27_primary_race_tiffany_caban_for_district/)|
+|Fordham, Morris Heights, University Heights, Kingsbridge|  Pierina Ana Sanchez|u/scooterflaneuse|[Sanchez](https://www.reddit.com/r/MicromobilityNYC/comments/14cno4x/june_27_primary_race_tiffany_caban_for_district/)|
+|Jackson Heights|  Shekar Krishnan|u/scooterflaneuse|[Krishnan](https://www.reddit.com/r/MicromobilityNYC/comments/14ehddq/the_june_27_primary_is_our_chance_to_make_a/)|
+|Astoria, LIC, Sunnyside|  Julie Won|u/scooterflaneuse|[Won](https://www.reddit.com/r/MicromobilityNYC/comments/14ehddq/the_june_27_primary_is_our_chance_to_make_a/)|
+|||||
+|||||
+
+&#x200B;
+--------------------------------------------------------------------------------
+
